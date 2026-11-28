@@ -1,8 +1,88 @@
 {
-  "nextSearch": 4,
-  "runs": 265,
-  "lastRun": "2026-11-28T17:31:33.134055Z",
+  "nextSearch": 0,
+  "runs": 266,
+  "lastRun": "2026-11-28T23:40:16.448521Z",
   "starHistory": {
+    "nocobase/nocobase": {
+      "stars": 25043,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "copilotkit/openbot": {
+      "stars": 13917,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "miurla/morphic": {
+      "stars": 9370,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "shadcn-ui/ui": {
+      "stars": 129350,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "comarkdown/comark": {
+      "stars": 1114,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "agnosticui/agnosticui": {
+      "stars": 832,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "receptron/mulmochat": {
+      "stars": 180,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "builderio/agent-native": {
+      "stars": 7802,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "a2ui-project/a2ui": {
+      "stars": 18986,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "moi-computer/moi": {
+      "stars": 215,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "sagarmainkar/hermes-genui": {
+      "stars": 141,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "vcmf/dim0": {
+      "stars": 214,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "marvkr/better-design": {
+      "stars": 612,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "mobilereality/mdma": {
+      "stars": 77,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "receptron/mulmoterminal": {
+      "stars": 281,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "thibautrey/multivibe": {
+      "stars": 61,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "mindlab-research/dsh-generative-ui": {
+      "stars": 211,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "ryoitabashi/shelly": {
+      "stars": 77,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "anton-abyzov/specweave": {
+      "stars": 177,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
+    "xiaolai/vmark": {
+      "stars": 938,
+      "observedAt": "2026-11-28T23:40:13.230845Z"
+    },
     "jetbrains/thinkrail": {
       "stars": 8484,
       "observedAt": "2026-11-28T17:31:29.889495Z"
@@ -13,10 +93,6 @@
     },
     "foryourhealth111-pixel/vibe-skills": {
       "stars": 3856,
-      "observedAt": "2026-11-28T17:31:29.889495Z"
-    },
-    "nocobase/nocobase": {
-      "stars": 25043,
       "observedAt": "2026-11-28T17:31:29.889495Z"
     },
     "upstash/context7": {
@@ -151,68 +227,12 @@
       "stars": 586,
       "observedAt": "2026-11-28T07:46:39.701719Z"
     },
-    "copilotkit/openbot": {
-      "stars": 13799,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "miurla/morphic": {
-      "stars": 9369,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "shadcn-ui/ui": {
-      "stars": 129264,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "comarkdown/comark": {
-      "stars": 1112,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "agnosticui/agnosticui": {
-      "stars": 831,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "receptron/mulmochat": {
-      "stars": 180,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "builderio/agent-native": {
-      "stars": 7800,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "a2ui-project/a2ui": {
-      "stars": 18894,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "moi-computer/moi": {
-      "stars": 214,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
     "marcusquinn/aidevops": {
       "stars": 474,
       "observedAt": "2026-11-27T21:25:56.727023Z"
     },
-    "sagarmainkar/hermes-genui": {
-      "stars": 140,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "vcmf/dim0": {
-      "stars": 214,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "marvkr/better-design": {
-      "stars": 608,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
     "mustbesimo/web-design-studio": {
       "stars": 59,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "mobilereality/mdma": {
-      "stars": 77,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "receptron/mulmoterminal": {
-      "stars": 279,
       "observedAt": "2026-11-27T21:25:56.727023Z"
     },
     "the911fund/skill-of-skills": {
@@ -221,10 +241,6 @@
     },
     "brianpetro/obsidian-smart-connections": {
       "stars": 5582,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
-    },
-    "thibautrey/multivibe": {
-      "stars": 61,
       "observedAt": "2026-11-27T21:25:56.727023Z"
     },
     "devcxl/mattpocock-skills-zh": {
@@ -255,10 +271,6 @@
       "stars": 3274,
       "observedAt": "2026-11-26T03:33:51.018586Z"
     },
-    "mindlab-research/dsh-generative-ui": {
-      "stars": 210,
-      "observedAt": "2026-11-25T08:32:06.373978Z"
-    },
     "dyoshikawa/rulesync": {
       "stars": 1646,
       "observedAt": "2026-11-25T08:32:06.373978Z"
@@ -286,10 +298,6 @@
     "octane0411/open-vibe-island": {
       "stars": 2104,
       "observedAt": "2026-11-23T12:37:10.259223Z"
-    },
-    "ryoitabashi/shelly": {
-      "stars": 75,
-      "observedAt": "2026-11-22T19:38:10.944809Z"
     },
     "sylinko/everywhere": {
       "stars": 6363,
@@ -367,10 +375,6 @@
       "stars": 318,
       "observedAt": "2026-11-12T07:08:35.272493Z"
     },
-    "anton-abyzov/specweave": {
-      "stars": 171,
-      "observedAt": "2026-11-12T07:08:35.272493Z"
-    },
     "cattmonkey/chaosintelligence": {
       "stars": 374,
       "observedAt": "2026-11-11T06:16:45.034774Z"
@@ -406,10 +410,6 @@
     "lingfengqaq/webnovel-writer": {
       "stars": 7884,
       "observedAt": "2026-11-07T05:57:36.254108Z"
-    },
-    "xiaolai/vmark": {
-      "stars": 898,
-      "observedAt": "2026-11-05T06:44:29.078701Z"
     },
     "bitjaru/styleseed": {
       "stars": 1002,
