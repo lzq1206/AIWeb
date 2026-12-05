@@ -1,19 +1,87 @@
 {
-  "nextSearch": 2,
-  "runs": 276,
-  "lastRun": "2026-12-04T20:49:09.046013Z",
+  "nextSearch": 4,
+  "runs": 277,
+  "lastRun": "2026-12-05T02:54:12.543467Z",
   "starHistory": {
     "jetbrains/thinkrail": {
-      "stars": 8549,
-      "observedAt": "2026-12-04T20:49:05.304052Z"
+      "stars": 8552,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
     },
     "onlook-dev/onlook": {
-      "stars": 28171,
-      "observedAt": "2026-12-04T20:49:05.304052Z"
+      "stars": 28167,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
     },
     "foryourhealth111-pixel/vibe-skills": {
-      "stars": 3857,
-      "observedAt": "2026-12-04T20:49:05.304052Z"
+      "stars": 3858,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "nocobase/nocobase": {
+      "stars": 25134,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "upstash/context7": {
+      "stars": 65893,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "nexu-io/open-design": {
+      "stars": 111067,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "zarazhangrui/frontend-slides": {
+      "stars": 33780,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "wonderwhy-er/desktopcommandermcp": {
+      "stars": 10526,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "zilliztech/claude-context": {
+      "stars": 12754,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "egonex-ai/understand-anything": {
+      "stars": 95486,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "oraios/serena": {
+      "stars": 31969,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "agent-of-empires/agent-of-empires": {
+      "stars": 5290,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "smtg-ai/claude-squad": {
+      "stars": 8924,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "spacering-net/codeg": {
+      "stars": 4854,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "vinvcn/mattpocock-skills-zh-cn": {
+      "stars": 6323,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "tutti-os/tutti": {
+      "stars": 3990,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "haydenschmitty/floorplan": {
+      "stars": 7609,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "nexu-io/opengame": {
+      "stars": 5480,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "khazp/vibe-coding-prompt-template": {
+      "stars": 3290,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
+    },
+    "automazeio/ccpm": {
+      "stars": 8481,
+      "observedAt": "2026-12-05T02:54:09.210629Z"
     },
     "chaterm/chaterm": {
       "stars": 3121,
@@ -82,14 +150,6 @@
     "zseven-w/rish-app": {
       "stars": 164,
       "observedAt": "2026-12-04T20:49:05.304052Z"
-    },
-    "nocobase/nocobase": {
-      "stars": 25126,
-      "observedAt": "2026-12-04T09:40:00.984303Z"
-    },
-    "upstash/context7": {
-      "stars": 65856,
-      "observedAt": "2026-12-04T09:40:00.984303Z"
     },
     "copilotkit/openbot": {
       "stars": 14656,
@@ -162,66 +222,6 @@
     "silexlabs/silex": {
       "stars": 3052,
       "observedAt": "2026-12-04T09:40:00.984303Z"
-    },
-    "nexu-io/open-design": {
-      "stars": 110867,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "zarazhangrui/frontend-slides": {
-      "stars": 33645,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "wonderwhy-er/desktopcommandermcp": {
-      "stars": 10516,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "zilliztech/claude-context": {
-      "stars": 12750,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "egonex-ai/understand-anything": {
-      "stars": 95302,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "oraios/serena": {
-      "stars": 31935,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "agent-of-empires/agent-of-empires": {
-      "stars": 5287,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "smtg-ai/claude-squad": {
-      "stars": 8918,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "spacering-net/codeg": {
-      "stars": 4832,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "vinvcn/mattpocock-skills-zh-cn": {
-      "stars": 6302,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "tutti-os/tutti": {
-      "stars": 3990,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "haydenschmitty/floorplan": {
-      "stars": 7536,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "nexu-io/opengame": {
-      "stars": 5188,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "khazp/vibe-coding-prompt-template": {
-      "stars": 3286,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
-    },
-    "automazeio/ccpm": {
-      "stars": 8480,
-      "observedAt": "2026-12-03T17:17:03.121642Z"
     },
     "jaycrl/mobilevc": {
       "stars": 215,
