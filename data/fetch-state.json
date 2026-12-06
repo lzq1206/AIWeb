@@ -1,8 +1,88 @@
 {
-  "nextSearch": 4,
-  "runs": 280,
-  "lastRun": "2026-12-06T02:20:22.912274Z",
+  "nextSearch": 0,
+  "runs": 281,
+  "lastRun": "2026-12-06T11:52:36.960197Z",
   "starHistory": {
+    "nocobase/nocobase": {
+      "stars": 25148,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "upstash/context7": {
+      "stars": 65968,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "copilotkit/openbot": {
+      "stars": 14777,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "miurla/morphic": {
+      "stars": 9400,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "shadcn-ui/ui": {
+      "stars": 130063,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "comarkdown/comark": {
+      "stars": 1119,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "agnosticui/agnosticui": {
+      "stars": 834,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "receptron/mulmochat": {
+      "stars": 181,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "builderio/agent-native": {
+      "stars": 7847,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "a2ui-project/a2ui": {
+      "stars": 19405,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "sagarmainkar/hermes-genui": {
+      "stars": 178,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "mindlab-research/dsh-generative-ui": {
+      "stars": 215,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "moi-computer/moi": {
+      "stars": 218,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "marcusquinn/aidevops": {
+      "stars": 482,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "receptron/mulmoterminal": {
+      "stars": 288,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "footprintai/containarium": {
+      "stars": 321,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "pengyue-polaron/deepseek-harness-genui": {
+      "stars": 129,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "mustbesimo/web-design-studio": {
+      "stars": 60,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "vibex-ai/vibex": {
+      "stars": 363,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
+    "polterguy/magic": {
+      "stars": 1257,
+      "observedAt": "2026-12-06T11:52:33.475829Z"
+    },
     "jetbrains/thinkrail": {
       "stars": 8561,
       "observedAt": "2026-12-06T02:20:19.448661Z"
@@ -13,14 +93,6 @@
     },
     "foryourhealth111-pixel/vibe-skills": {
       "stars": 3859,
-      "observedAt": "2026-12-06T02:20:19.448661Z"
-    },
-    "nocobase/nocobase": {
-      "stars": 25147,
-      "observedAt": "2026-12-06T02:20:19.448661Z"
-    },
-    "upstash/context7": {
-      "stars": 65948,
       "observedAt": "2026-12-06T02:20:19.448661Z"
     },
     "nexu-io/open-design": {
@@ -151,52 +223,8 @@
       "stars": 164,
       "observedAt": "2026-12-05T20:28:21.940725Z"
     },
-    "copilotkit/openbot": {
-      "stars": 14722,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "miurla/morphic": {
-      "stars": 9397,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "shadcn-ui/ui": {
-      "stars": 130003,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "comarkdown/comark": {
-      "stars": 1119,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "agnosticui/agnosticui": {
-      "stars": 834,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "receptron/mulmochat": {
-      "stars": 181,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "builderio/agent-native": {
-      "stars": 7842,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "a2ui-project/a2ui": {
-      "stars": 19353,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "sagarmainkar/hermes-genui": {
-      "stars": 175,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
     "mobilereality/mdma": {
       "stars": 77,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "mindlab-research/dsh-generative-ui": {
-      "stars": 215,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "moi-computer/moi": {
-      "stars": 218,
       "observedAt": "2026-12-05T11:55:52.767546Z"
     },
     "sujalxplores/v0.diy": {
@@ -213,10 +241,6 @@
     },
     "ccharlie-xiu/wuch-ai": {
       "stars": 101,
-      "observedAt": "2026-12-05T11:55:52.767546Z"
-    },
-    "marcusquinn/aidevops": {
-      "stars": 481,
       "observedAt": "2026-12-05T11:55:52.767546Z"
     },
     "acoder-ai-infra/agenui-studio": {
@@ -243,20 +267,12 @@
       "stars": 91,
       "observedAt": "2026-12-04T09:40:00.984303Z"
     },
-    "receptron/mulmoterminal": {
-      "stars": 287,
-      "observedAt": "2026-12-04T09:40:00.984303Z"
-    },
     "thibautrey/multivibe": {
       "stars": 61,
       "observedAt": "2026-12-04T09:40:00.984303Z"
     },
     "sylinko/everywhere": {
       "stars": 6386,
-      "observedAt": "2026-12-04T09:40:00.984303Z"
-    },
-    "footprintai/containarium": {
-      "stars": 321,
       "observedAt": "2026-12-04T09:40:00.984303Z"
     },
     "silexlabs/silex": {
@@ -266,10 +282,6 @@
     "jaycrl/mobilevc": {
       "stars": 215,
       "observedAt": "2026-12-02T15:07:05.137275Z"
-    },
-    "pengyue-polaron/deepseek-harness-genui": {
-      "stars": 129,
-      "observedAt": "2026-12-01T16:02:53.670790Z"
     },
     "baidu/cosui": {
       "stars": 105,
@@ -294,10 +306,6 @@
     "zhnt/loushang": {
       "stars": 2107,
       "observedAt": "2026-11-28T17:31:29.889495Z"
-    },
-    "mustbesimo/web-design-studio": {
-      "stars": 59,
-      "observedAt": "2026-11-27T21:25:56.727023Z"
     },
     "brianpetro/obsidian-smart-connections": {
       "stars": 5582,
@@ -350,10 +358,6 @@
     "promptpartner/agentsmith": {
       "stars": 144,
       "observedAt": "2026-11-21T19:14:56.899030Z"
-    },
-    "vibex-ai/vibex": {
-      "stars": 308,
-      "observedAt": "2026-11-21T10:59:34.841002Z"
     },
     "herdodp/snapgent-connector": {
       "stars": 314,
@@ -458,10 +462,6 @@
     "mohi-devhub/antivibe": {
       "stars": 1131,
       "observedAt": "2026-10-31T19:16:22.863321Z"
-    },
-    "polterguy/magic": {
-      "stars": 1206,
-      "observedAt": "2026-10-31T12:27:27.521141Z"
     },
     "rizukirr/no-vibe": {
       "stars": 44,
