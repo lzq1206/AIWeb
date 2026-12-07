@@ -1,18 +1,116 @@
 {
-  "generatedAt": "2026-12-06T20:29:45.181793Z",
+  "generatedAt": "2026-12-07T02:32:21.458273Z",
   "batch": {
     "size": 20,
     "queries": [
-      "vibecoding-hot",
-      "vibecoding-rising"
+      "vibe-coding-hot",
+      "vibe-coding-rising"
     ],
     "modes": [
       "stars",
       "updated"
     ],
-    "window": "pushed since 2026-06-09"
+    "window": "pushed since 2026-06-10"
   },
   "items": [
+    {
+      "id": "nexu-io__open-design",
+      "repo": "nexu-io/open-design",
+      "name": "open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI…",
+      "url": "https://github.com/nexu-io/open-design",
+      "stars": 111320,
+      "forks": 12537,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design",
+        "cursor-design",
+        "deepseek"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "agent skills",
+        "ai design",
+        "byok"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/nexu-io/open-design",
+      "coverHeight": 211,
+      "coverColor": "#5b3d5c",
+      "score": 189.6,
+      "starsDelta": 140,
+      "starsPerDay": 138.8,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "claude",
+        "codex",
+        "deepseek",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-04-28T04:25:20Z",
+      "pushedAt": "2026-12-07T02:18:21Z",
+      "likes": 0,
+      "rank": 1
+    },
+    {
+      "id": "egonex-ai__understand-anything",
+      "repo": "Egonex-AI/Understand-Anything",
+      "name": "Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot,…",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "stars": 95672,
+      "forks": 8143,
+      "language": "TypeScript",
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis",
+        "codex",
+        "codex-skills",
+        "developer-tools-ai-agent"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "antigravity skills",
+        "business knowledge",
+        "claude code"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/Egonex-AI/Understand-Anything",
+      "coverHeight": 178,
+      "coverColor": "#5b3d5c",
+      "score": 185.9,
+      "starsDelta": 115,
+      "starsPerDay": 114.1,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "claude",
+        "codex",
+        "copilot",
+        "gemini",
+        "llm",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-03-15T02:30:51Z",
+      "pushedAt": "2026-11-25T06:30:57Z",
+      "likes": 0,
+      "rank": 2
+    },
     {
       "id": "leonxlnx__taste-skill",
       "repo": "Leonxlnx/taste-skill",
@@ -54,7 +152,7 @@
       "createdAt": "2026-02-19T21:44:05Z",
       "pushedAt": "2026-10-12T19:06:27Z",
       "likes": 0,
-      "rank": 1,
+      "rank": 3,
       "starsDelta": 403,
       "starsPerDay": 406.8,
       "trendLabel": "rising",
@@ -66,8 +164,8 @@
       "name": "opengame",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to Tap…",
       "url": "https://github.com/nexu-io/opengame",
-      "stars": 5646,
-      "forks": 868,
+      "stars": 5847,
+      "forks": 892,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -89,9 +187,9 @@
       "thumbnail": "https://opengraph.githubassets.com/1/nexu-io/opengame",
       "coverHeight": 175,
       "coverColor": "#3f345f",
-      "score": 165.5,
-      "starsDelta": 166,
-      "starsPerDay": 170.0,
+      "score": 165.8,
+      "starsDelta": 201,
+      "starsPerDay": 199.3,
       "trendLabel": "rising",
       "aiSignals": [
         "agent",
@@ -105,9 +203,9 @@
       "sourceQuery": "vibe-coding-hot",
       "searchMode": "stars",
       "createdAt": "2026-11-25T10:35:45Z",
-      "pushedAt": "2026-12-05T20:27:12Z",
+      "pushedAt": "2026-12-06T20:28:18Z",
       "likes": 0,
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "shadcn-ui__ui",
@@ -151,7 +249,7 @@
       "createdAt": "2023-01-04T12:43:27Z",
       "pushedAt": "2026-12-06T08:30:18Z",
       "likes": 0,
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "zarazhangrui__frontend-slides",
@@ -159,8 +257,8 @@
       "name": "frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "url": "https://github.com/zarazhangrui/frontend-slides",
-      "stars": 33856,
-      "forks": 2566,
+      "stars": 33936,
+      "forks": 2572,
       "language": "JavaScript",
       "topics": [
         "ai-slides",
@@ -182,7 +280,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/zarazhangrui/frontend-slides",
       "coverHeight": 207,
       "coverColor": "#244867",
-      "score": 162.9,
+      "score": 163.0,
       "aiSignals": [
         "agent",
         "ai",
@@ -196,9 +294,9 @@
       "createdAt": "2026-01-28T00:42:34Z",
       "pushedAt": "2026-06-23T20:08:19Z",
       "likes": 0,
-      "rank": 4,
-      "starsDelta": 76,
-      "starsPerDay": 77.8,
+      "rank": 6,
+      "starsDelta": 80,
+      "starsPerDay": 79.3,
       "trendLabel": "rising",
       "searchMode": "stars"
     },
@@ -243,7 +341,7 @@
       "createdAt": "2025-01-06T22:22:48Z",
       "pushedAt": "2026-10-03T23:20:51Z",
       "likes": 0,
-      "rank": 5,
+      "rank": 7,
       "starsDelta": 724,
       "starsPerDay": 41.1,
       "trendLabel": "rising",
@@ -255,8 +353,8 @@
       "name": "context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "url": "https://github.com/upstash/context7",
-      "stars": 65968,
-      "forks": 3320,
+      "stars": 65992,
+      "forks": 3322,
       "language": "TypeScript",
       "topics": [
         "llm",
@@ -274,69 +372,20 @@
       "thumbnail": "https://opengraph.githubassets.com/1/upstash/context7",
       "coverHeight": 252,
       "coverColor": "#214b4c",
-      "score": 161.2,
+      "score": 159.2,
       "aiSignals": [
         "ai",
         "llm",
         "mcp",
         "vibe"
       ],
-      "sourceQuery": "vibe-phrase-rising",
+      "sourceQuery": "vibe-coding-hot",
       "createdAt": "2025-03-26T23:40:39Z",
       "pushedAt": "2026-12-06T11:09:02Z",
       "likes": 0,
-      "rank": 6,
-      "starsDelta": 20,
-      "starsPerDay": 50.3,
-      "trendLabel": "rising",
-      "searchMode": "updated"
-    },
-    {
-      "id": "onlook-dev__onlook",
-      "repo": "onlook-dev/onlook",
-      "name": "onlook",
-      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for D…",
-      "url": "https://github.com/onlook-dev/onlook",
-      "stars": 28202,
-      "forks": 2228,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "astryx",
-        "claude-code",
-        "codex",
-        "cursor",
-        "design",
-        "design-system",
-        "design-to-code"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "AI",
-        "astryx",
-        "claude code"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/onlook-dev/onlook",
-      "coverHeight": 194,
-      "coverColor": "#345449",
-      "score": 160.0,
-      "aiSignals": [
-        "agent",
-        "ai",
-        "ai-first",
-        "claude",
-        "codex",
-        "vibe",
-        "vibecoding"
-      ],
-      "sourceQuery": "vibecoding-hot",
-      "createdAt": "2024-06-25T19:16:02Z",
-      "pushedAt": "2026-12-06T06:54:05Z",
-      "likes": 0,
-      "rank": 7,
-      "starsDelta": 10,
-      "starsPerDay": 13.2,
+      "rank": 8,
+      "starsDelta": 24,
+      "starsPerDay": 39.3,
       "trendLabel": "rising",
       "searchMode": "stars"
     },
@@ -379,11 +428,59 @@
       "createdAt": "2026-08-17T00:44:59Z",
       "pushedAt": "2026-12-06T06:55:48Z",
       "likes": 0,
-      "rank": 8,
+      "rank": 9,
       "starsDelta": 55,
       "starsPerDay": 55.1,
       "trendLabel": "rising",
       "searchMode": "updated"
+    },
+    {
+      "id": "oraios__serena",
+      "repo": "oraios/serena",
+      "name": "serena",
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
+      "url": "https://github.com/oraios/serena",
+      "stars": 32015,
+      "forks": 2196,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-coding",
+        "claude",
+        "claude-code",
+        "codex",
+        "ide",
+        "jetbrains"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "AI",
+        "ai coding",
+        "claude"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/oraios/serena",
+      "coverHeight": 185,
+      "coverColor": "#624237",
+      "score": 157.0,
+      "starsDelta": 23,
+      "starsPerDay": 22.8,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "claude",
+        "codex",
+        "mcp",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2025-03-23T22:35:24Z",
+      "pushedAt": "2026-12-04T10:19:52Z",
+      "likes": 0,
+      "rank": 10
     },
     {
       "id": "anbeime__skill",
@@ -431,54 +528,102 @@
       "createdAt": "2026-02-02T09:12:57Z",
       "pushedAt": "2026-11-24T02:07:57Z",
       "likes": 0,
-      "rank": 9
+      "rank": 11
     },
     {
-      "id": "haydenschmitty__floorplan",
-      "repo": "haydenschmitty/floorplan",
-      "name": "floorplan",
-      "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-      "url": "https://github.com/haydenschmitty/floorplan",
-      "stars": 7653,
-      "forks": 707,
-      "language": "JavaScript",
+      "id": "onlook-dev__onlook",
+      "repo": "onlook-dev/onlook",
+      "name": "onlook",
+      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for D…",
+      "url": "https://github.com/onlook-dev/onlook",
+      "stars": 28204,
+      "forks": 2230,
+      "language": "TypeScript",
       "topics": [
-        "ai-coding",
-        "architecture-diagram",
-        "claude",
+        "ai",
+        "astryx",
         "claude-code",
-        "claude-code-plugin",
-        "codebase-visualization",
         "codex",
-        "codex-plugin"
+        "cursor",
+        "design",
+        "design-system",
+        "design-to-code"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "AI",
+        "astryx",
+        "claude code"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/onlook-dev/onlook",
+      "coverHeight": 194,
+      "coverColor": "#345449",
+      "score": 156.1,
+      "aiSignals": [
+        "agent",
+        "ai",
+        "ai-first",
+        "claude",
+        "codex",
+        "vibe",
+        "vibecoding"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "createdAt": "2024-06-25T19:16:02Z",
+      "pushedAt": "2026-12-07T02:03:45Z",
+      "likes": 0,
+      "rank": 12,
+      "starsDelta": 2,
+      "starsPerDay": 7.9,
+      "trendLabel": "rising",
+      "searchMode": "stars"
+    },
+    {
+      "id": "nocobase__nocobase",
+      "repo": "nocobase/nocobase",
+      "name": "nocobase",
+      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, an…",
+      "url": "https://github.com/nocobase/nocobase",
+      "stars": 25155,
+      "forks": 2972,
+      "language": "TypeScript",
+      "topics": [
+        "admin-dashboard",
+        "agent-harness",
+        "agent-orchestration",
+        "ai-governance",
+        "ai-tools",
+        "coding-agent",
+        "crm",
+        "deepseek-harness"
       ],
       "category": "Agent",
       "tags": [
         "Agent",
-        "ai coding",
-        "architecture diagram",
-        "claude"
+        "admin dashboard",
+        "agent harness",
+        "agent orchestration"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/1/haydenschmitty/floorplan",
-      "coverHeight": 175,
-      "coverColor": "#3f345f",
-      "score": 150.0,
-      "starsDelta": 44,
-      "starsPerDay": 45.1,
+      "thumbnail": "https://opengraph.githubassets.com/1/nocobase/nocobase",
+      "coverHeight": 171,
+      "coverColor": "#214b4c",
+      "score": 150.1,
+      "starsDelta": 7,
+      "starsPerDay": 11.5,
       "trendLabel": "rising",
       "aiSignals": [
+        "agent",
         "ai",
-        "claude",
-        "codex",
-        "openai",
+        "deepseek",
         "vibe"
       ],
       "sourceQuery": "vibe-coding-hot",
       "searchMode": "stars",
-      "createdAt": "2026-10-27T12:03:01Z",
-      "pushedAt": "2026-11-16T16:57:59Z",
+      "createdAt": "2020-10-24T07:27:48Z",
+      "pushedAt": "2026-12-07T02:31:24Z",
       "likes": 0,
-      "rank": 10
+      "rank": 13
     },
     {
       "id": "wonderwhy-er__desktopcommandermcp",
@@ -486,8 +631,8 @@
       "name": "DesktopCommanderMCP",
       "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
       "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
-      "stars": 10536,
-      "forks": 1316,
+      "stars": 10549,
+      "forks": 1321,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -509,7 +654,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/wonderwhy-er/DesktopCommanderMCP",
       "coverHeight": 172,
       "coverColor": "#5b3d5c",
-      "score": 148.3,
+      "score": 150.0,
       "aiSignals": [
         "agent",
         "ai",
@@ -522,9 +667,106 @@
       "createdAt": "2024-12-04T08:26:08Z",
       "pushedAt": "2026-12-04T22:53:28Z",
       "likes": 0,
-      "rank": 11,
-      "starsDelta": 10,
-      "starsPerDay": 10.2,
+      "rank": 14,
+      "starsDelta": 13,
+      "starsPerDay": 12.9,
+      "trendLabel": "rising",
+      "searchMode": "stars"
+    },
+    {
+      "id": "haydenschmitty__floorplan",
+      "repo": "haydenschmitty/floorplan",
+      "name": "floorplan",
+      "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+      "url": "https://github.com/haydenschmitty/floorplan",
+      "stars": 7696,
+      "forks": 714,
+      "language": "JavaScript",
+      "topics": [
+        "ai-coding",
+        "architecture-diagram",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-visualization",
+        "codex",
+        "codex-plugin"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "ai coding",
+        "architecture diagram",
+        "claude"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/haydenschmitty/floorplan",
+      "coverHeight": 175,
+      "coverColor": "#3f345f",
+      "score": 149.5,
+      "starsDelta": 43,
+      "starsPerDay": 42.6,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "ai",
+        "claude",
+        "codex",
+        "openai",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-10-27T12:03:01Z",
+      "pushedAt": "2026-11-16T16:57:59Z",
+      "likes": 0,
+      "rank": 15
+    },
+    {
+      "id": "zilliztech__claude-context",
+      "repo": "zilliztech/claude-context",
+      "name": "claude-context",
+      "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
+      "url": "https://github.com/zilliztech/claude-context",
+      "stars": 12758,
+      "forks": 947,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agentic-rag",
+        "ai-coding",
+        "claude-code",
+        "code-generation",
+        "code-search",
+        "cursor",
+        "embedding"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "agentic rag",
+        "ai coding",
+        "claude code"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/zilliztech/claude-context",
+      "coverHeight": 195,
+      "coverColor": "#214b4c",
+      "score": 144.2,
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "coding agent",
+        "gemini",
+        "mcp",
+        "openai"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "createdAt": "2025-06-06T02:12:47Z",
+      "pushedAt": "2026-11-24T09:49:54Z",
+      "likes": 0,
+      "rank": 16,
+      "starsDelta": 4,
+      "starsPerDay": 4.0,
       "trendLabel": "rising",
       "searchMode": "stars"
     },
@@ -574,7 +816,54 @@
       "createdAt": "2026-05-11T09:40:38Z",
       "pushedAt": "2026-11-10T17:49:20Z",
       "likes": 0,
-      "rank": 12
+      "rank": 17
+    },
+    {
+      "id": "jetbrains__thinkrail",
+      "repo": "JetBrains/thinkrail",
+      "name": "thinkrail",
+      "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "stars": 8568,
+      "forks": 553,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-coding",
+        "ai-tools",
+        "pi-agent",
+        "pi-agent-extension"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "agent skills",
+        "agentic ai",
+        "agentic workflow"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/JetBrains/thinkrail",
+      "coverHeight": 196,
+      "coverColor": "#3f345f",
+      "score": 141.9,
+      "starsDelta": 3,
+      "starsPerDay": 11.9,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "vibe",
+        "vibecoding"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-07-08T07:40:43Z",
+      "pushedAt": "2026-12-07T00:22:56Z",
+      "likes": 0,
+      "rank": 18
     },
     {
       "id": "the-open-engine__zeroshot",
@@ -623,7 +912,7 @@
       "createdAt": "2025-12-25T17:12:45Z",
       "pushedAt": "2026-10-11T08:26:52Z",
       "likes": 0,
-      "rank": 13
+      "rank": 19
     },
     {
       "id": "tianma-if__edgeever",
@@ -669,7 +958,55 @@
       "createdAt": "2026-06-26T06:59:58Z",
       "pushedAt": "2026-12-05T11:07:43Z",
       "likes": 0,
-      "rank": 14
+      "rank": 20
+    },
+    {
+      "id": "vinvcn__mattpocock-skills-zh-cn",
+      "repo": "vinvcn/mattpocock-skills-zh-CN",
+      "name": "mattpocock-skills-zh-CN",
+      "description": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
+      "url": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+      "stars": 6360,
+      "forks": 496,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "chinese",
+        "developer-skills",
+        "productivity",
+        "prompt-engineering",
+        "skills",
+        "translation",
+        "vibe-coding"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "ai agent",
+        "chinese",
+        "developer skills"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/vinvcn/mattpocock-skills-zh-CN",
+      "coverHeight": 261,
+      "coverColor": "#244867",
+      "score": 141.1,
+      "starsDelta": 20,
+      "starsPerDay": 19.8,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "claude",
+        "codex",
+        "prompt",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-04-28T09:21:14Z",
+      "pushedAt": "2026-12-02T08:17:57Z",
+      "likes": 0,
+      "rank": 21
     },
     {
       "id": "zseven-w__openpencil",
@@ -714,59 +1051,11 @@
       "createdAt": "2026-02-17T10:51:46Z",
       "pushedAt": "2026-12-06T14:07:11Z",
       "likes": 0,
-      "rank": 15,
+      "rank": 22,
       "starsDelta": 4,
       "starsPerDay": 4.0,
       "trendLabel": "rising",
       "searchMode": "stars"
-    },
-    {
-      "id": "vinvcn__mattpocock-skills-zh-cn",
-      "repo": "vinvcn/mattpocock-skills-zh-CN",
-      "name": "mattpocock-skills-zh-CN",
-      "description": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
-      "url": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
-      "stars": 6340,
-      "forks": 492,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agent",
-        "chinese",
-        "developer-skills",
-        "productivity",
-        "prompt-engineering",
-        "skills",
-        "translation",
-        "vibe-coding"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "ai agent",
-        "chinese",
-        "developer skills"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/vinvcn/mattpocock-skills-zh-CN",
-      "coverHeight": 261,
-      "coverColor": "#244867",
-      "score": 140.2,
-      "starsDelta": 17,
-      "starsPerDay": 17.4,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "ai",
-        "claude",
-        "codex",
-        "prompt",
-        "vibe"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-04-28T09:21:14Z",
-      "pushedAt": "2026-12-02T08:17:57Z",
-      "likes": 0,
-      "rank": 16
     },
     {
       "id": "spacering-net__codeg",
@@ -774,8 +1063,8 @@
       "name": "codeg",
       "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.",
       "url": "https://github.com/spacering-net/codeg",
-      "stars": 4862,
-      "forks": 614,
+      "stars": 4873,
+      "forks": 616,
       "language": "Rust",
       "topics": [
         "acp",
@@ -797,9 +1086,9 @@
       "thumbnail": "https://opengraph.githubassets.com/1/spacering-net/codeg",
       "coverHeight": 262,
       "coverColor": "#3f345f",
-      "score": 138.6,
-      "starsDelta": 8,
-      "starsPerDay": 8.2,
+      "score": 140.8,
+      "starsDelta": 11,
+      "starsPerDay": 10.9,
       "trendLabel": "rising",
       "aiSignals": [
         "agent",
@@ -812,9 +1101,9 @@
       "sourceQuery": "vibe-coding-hot",
       "searchMode": "stars",
       "createdAt": "2026-02-09T09:22:50Z",
-      "pushedAt": "2026-12-05T14:45:10Z",
+      "pushedAt": "2026-12-07T02:26:13Z",
       "likes": 0,
-      "rank": 17
+      "rank": 23
     },
     {
       "id": "lingfengqaq__webnovel-writer",
@@ -857,54 +1146,7 @@
       "createdAt": "2026-01-02T15:15:58Z",
       "pushedAt": "2026-11-07T05:56:50Z",
       "likes": 0,
-      "rank": 18
-    },
-    {
-      "id": "jetbrains__thinkrail",
-      "repo": "JetBrains/thinkrail",
-      "name": "thinkrail",
-      "description": "ThinkRail is the agentic IDE that gets better every time you use it",
-      "url": "https://github.com/JetBrains/thinkrail",
-      "stars": 8565,
-      "forks": 554,
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "agent-skills",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-coding",
-        "ai-tools",
-        "pi-agent",
-        "pi-agent-extension"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "agent skills",
-        "agentic ai",
-        "agentic workflow"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/JetBrains/thinkrail",
-      "coverHeight": 196,
-      "coverColor": "#3f345f",
-      "score": 135.9,
-      "starsDelta": 4,
-      "starsPerDay": 5.3,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "agentic",
-        "ai",
-        "vibe",
-        "vibecoding"
-      ],
-      "sourceQuery": "vibecoding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-07-08T07:40:43Z",
-      "pushedAt": "2026-12-05T20:22:59Z",
-      "likes": 0,
-      "rank": 19
+      "rank": 24
     },
     {
       "id": "sylinko__everywhere",
@@ -953,7 +1195,7 @@
       "createdAt": "2025-04-23T08:19:33Z",
       "pushedAt": "2026-12-04T09:16:37Z",
       "likes": 0,
-      "rank": 20
+      "rank": 25
     },
     {
       "id": "tiann__hapi",
@@ -998,7 +1240,7 @@
       "createdAt": "2025-12-24T10:44:41Z",
       "pushedAt": "2026-11-11T05:10:42Z",
       "likes": 0,
-      "rank": 21
+      "rank": 26
     },
     {
       "id": "edison7009__echobird",
@@ -1044,7 +1286,7 @@
       "createdAt": "2026-02-15T12:36:33Z",
       "pushedAt": "2026-10-24T22:31:57Z",
       "likes": 0,
-      "rank": 22
+      "rank": 27
     },
     {
       "id": "jacob-bd__gemini-notebook-mcp-cli",
@@ -1081,7 +1323,7 @@
       "createdAt": "2025-12-23T02:07:42Z",
       "pushedAt": "2026-10-02T17:15:50Z",
       "likes": 0,
-      "rank": 23
+      "rank": 28
     },
     {
       "id": "mangi-11__eta",
@@ -1126,57 +1368,7 @@
       "createdAt": "2026-03-26T16:07:24Z",
       "pushedAt": "2026-11-25T08:14:06Z",
       "likes": 0,
-      "rank": 24
-    },
-    {
-      "id": "zilliztech__claude-context",
-      "repo": "zilliztech/claude-context",
-      "name": "claude-context",
-      "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
-      "url": "https://github.com/zilliztech/claude-context",
-      "stars": 12754,
-      "forks": 946,
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "agentic-rag",
-        "ai-coding",
-        "claude-code",
-        "code-generation",
-        "code-search",
-        "cursor",
-        "embedding"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "agentic rag",
-        "ai coding",
-        "claude code"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/zilliztech/claude-context",
-      "coverHeight": 195,
-      "coverColor": "#214b4c",
-      "score": 131.0,
-      "aiSignals": [
-        "agent",
-        "agentic",
-        "ai",
-        "claude",
-        "coding agent",
-        "gemini",
-        "mcp",
-        "openai"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "createdAt": "2025-06-06T02:12:47Z",
-      "pushedAt": "2026-11-24T09:49:54Z",
-      "likes": 0,
-      "rank": 25,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
-      "searchMode": "stars"
+      "rank": 29
     },
     {
       "id": "smtg-ai__claude-squad",
@@ -1184,8 +1376,8 @@
       "name": "claude-squad",
       "description": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",
       "url": "https://github.com/smtg-ai/claude-squad",
-      "stars": 8931,
-      "forks": 646,
+      "stars": 8939,
+      "forks": 645,
       "language": "Go",
       "topics": [
         "claude-code",
@@ -1204,9 +1396,9 @@
       "thumbnail": "https://opengraph.githubassets.com/1/smtg-ai/claude-squad",
       "coverHeight": 191,
       "coverColor": "#345449",
-      "score": 130.7,
-      "starsDelta": 7,
-      "starsPerDay": 7.2,
+      "score": 131.4,
+      "starsDelta": 8,
+      "starsPerDay": 7.9,
       "trendLabel": "rising",
       "aiSignals": [
         "ai",
@@ -1219,7 +1411,56 @@
       "createdAt": "2025-03-09T20:00:41Z",
       "pushedAt": "2026-11-13T13:13:11Z",
       "likes": 0,
-      "rank": 26
+      "rank": 30
+    },
+    {
+      "id": "tutti-os__tutti",
+      "repo": "tutti-os/tutti",
+      "name": "tutti",
+      "description": "Where people and agents build in tune.",
+      "url": "https://github.com/tutti-os/tutti",
+      "stars": 3992,
+      "forks": 379,
+      "language": "TypeScript",
+      "topics": [
+        "agent-collaboration",
+        "agent-orchestration",
+        "agent-workspace",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "ai-tools",
+        "ai-workspace"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "agent collaboration",
+        "agent orchestration",
+        "agent workspace"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/tutti-os/tutti",
+      "coverHeight": 260,
+      "coverColor": "#624237",
+      "score": 128.9,
+      "starsDelta": 2,
+      "starsPerDay": 2.0,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "codex",
+        "mcp",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-06-12T12:29:05Z",
+      "pushedAt": "2026-11-24T09:44:00Z",
+      "likes": 0,
+      "rank": 31
     },
     {
       "id": "automazeio__ccpm",
@@ -1263,7 +1504,7 @@
       "createdAt": "2025-08-18T23:20:08Z",
       "pushedAt": "2026-11-04T13:13:23Z",
       "likes": 0,
-      "rank": 27
+      "rank": 32
     },
     {
       "id": "flipped-aurora__gin-vue-admin",
@@ -1304,109 +1545,11 @@
       "createdAt": "2019-09-01T13:22:35Z",
       "pushedAt": "2026-11-20T11:16:25Z",
       "likes": 0,
-      "rank": 28,
+      "rank": 33,
       "starsDelta": 1,
       "starsPerDay": 1.0,
       "trendLabel": "rising",
       "searchMode": "stars"
-    },
-    {
-      "id": "zgsm-ai__costrict",
-      "repo": "zgsm-ai/costrict",
-      "name": "costrict",
-      "description": "Costrict - strict AI coder for enterprises, quality first, including AI Agent, AI CodeReview, AI Completion.",
-      "url": "https://github.com/zgsm-ai/costrict",
-      "stars": 4466,
-      "forks": 205,
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "ai",
-        "aicoding",
-        "claude",
-        "cline",
-        "cloud",
-        "coding",
-        "deepseek"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "AI",
-        "aicoding",
-        "claude"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/zgsm-ai/costrict",
-      "coverHeight": 174,
-      "coverColor": "#244867",
-      "score": 127.3,
-      "starsDelta": 1,
-      "starsPerDay": 1.0,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "ai",
-        "claude",
-        "deepseek",
-        "gemini",
-        "vibecoding"
-      ],
-      "sourceQuery": "vibecoding-hot",
-      "searchMode": "stars",
-      "createdAt": "2025-04-10T02:06:51Z",
-      "pushedAt": "2026-12-05T02:28:53Z",
-      "likes": 0,
-      "rank": 29
-    },
-    {
-      "id": "foryourhealth111-pixel__vibe-skills",
-      "repo": "foryourhealth111-pixel/Vibe-Skills",
-      "name": "Vibe-Skills",
-      "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
-      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
-      "stars": 3860,
-      "forks": 347,
-      "language": "Python",
-      "topics": [
-        "agent-framework",
-        "agent-skills",
-        "agentic-coding",
-        "ai-agents",
-        "ai-scientist",
-        "ai-skills",
-        "ai-workflow",
-        "automation"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "agent framework",
-        "agent skills",
-        "agentic coding"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/foryourhealth111-pixel/Vibe-Skills",
-      "coverHeight": 225,
-      "coverColor": "#214b4c",
-      "score": 127.3,
-      "starsDelta": 1,
-      "starsPerDay": 1.3,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "agentic",
-        "ai",
-        "claude",
-        "codex",
-        "llm",
-        "prompt",
-        "vibe"
-      ],
-      "sourceQuery": "vibecoding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-02-22T13:51:44Z",
-      "pushedAt": "2026-11-09T07:33:42Z",
-      "likes": 0,
-      "rank": 30
     },
     {
       "id": "cattmonkey__chaosintelligence",
@@ -1453,7 +1596,7 @@
       "createdAt": "2026-10-23T13:04:31Z",
       "pushedAt": "2026-10-24T16:30:44Z",
       "likes": 0,
-      "rank": 31
+      "rank": 34
     },
     {
       "id": "herdodp__snapgent-connector",
@@ -1501,55 +1644,7 @@
       "createdAt": "2026-10-22T23:09:29Z",
       "pushedAt": "2026-11-20T20:15:51Z",
       "likes": 0,
-      "rank": 32
-    },
-    {
-      "id": "khazp__vibe-coding-prompt-template",
-      "repo": "KhazP/vibe-coding-prompt-template",
-      "name": "vibe-coding-prompt-template",
-      "description": "Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs",
-      "url": "https://github.com/KhazP/vibe-coding-prompt-template",
-      "stars": 3290,
-      "forks": 391,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "ai-workflow",
-        "beginner-friendly",
-        "chatgpt",
-        "claude-code",
-        "code-quality",
-        "cursor",
-        "developer-tools"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "ai agents",
-        "ai workflow",
-        "beginner friendly"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/KhazP/vibe-coding-prompt-template",
-      "coverHeight": 224,
-      "coverColor": "#624237",
-      "score": 125.2,
-      "starsDelta": 4,
-      "starsPerDay": 2.9,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "ai",
-        "claude",
-        "gemini",
-        "llm",
-        "prompt",
-        "vibe"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2025-04-14T17:27:16Z",
-      "pushedAt": "2026-11-17T15:52:43Z",
-      "likes": 0,
-      "rank": 33
+      "rank": 35
     },
     {
       "id": "agent-of-empires__agent-of-empires",
@@ -1557,8 +1652,8 @@
       "name": "agent-of-empires",
       "description": "Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
       "url": "https://github.com/agent-of-empires/agent-of-empires",
-      "stars": 5284,
-      "forks": 436,
+      "stars": 5280,
+      "forks": 435,
       "language": "Rust",
       "topics": [
         "ai-coding",
@@ -1597,9 +1692,9 @@
       "sourceQuery": "vibe-coding-hot",
       "searchMode": "stars",
       "createdAt": "2026-01-09T17:23:31Z",
-      "pushedAt": "2026-12-06T01:36:52Z",
+      "pushedAt": "2026-12-07T02:29:30Z",
       "likes": 0,
-      "rank": 34
+      "rank": 36
     },
     {
       "id": "aider-ai__aider",
@@ -1643,7 +1738,7 @@
       "createdAt": "2023-05-09T18:57:49Z",
       "pushedAt": "2026-05-22T14:02:20Z",
       "likes": 0,
-      "rank": 35
+      "rank": 37
     },
     {
       "id": "himovo__movo",
@@ -1691,7 +1786,7 @@
       "createdAt": "2026-09-01T08:46:57Z",
       "pushedAt": "2026-11-27T07:58:28Z",
       "likes": 0,
-      "rank": 36
+      "rank": 38
     },
     {
       "id": "demondamon__agenticx",
@@ -1738,7 +1833,7 @@
       "createdAt": "2024-03-15T06:11:32Z",
       "pushedAt": "2026-11-14T05:29:33Z",
       "likes": 0,
-      "rank": 37
+      "rank": 39
     },
     {
       "id": "miurla__morphic",
@@ -1778,11 +1873,61 @@
       "createdAt": "2024-04-05T13:55:29Z",
       "pushedAt": "2026-12-05T02:57:28Z",
       "likes": 0,
-      "rank": 38,
+      "rank": 40,
       "starsDelta": 3,
       "starsPerDay": 3.0,
       "trendLabel": "rising",
       "searchMode": "updated"
+    },
+    {
+      "id": "foryourhealth111-pixel__vibe-skills",
+      "repo": "foryourhealth111-pixel/Vibe-Skills",
+      "name": "Vibe-Skills",
+      "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "stars": 3860,
+      "forks": 347,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "ai-scientist",
+        "ai-skills",
+        "ai-workflow",
+        "automation"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "agent framework",
+        "agent skills",
+        "agentic coding"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/foryourhealth111-pixel/Vibe-Skills",
+      "coverHeight": 225,
+      "coverColor": "#214b4c",
+      "score": 120.4,
+      "starsDelta": 0,
+      "starsPerDay": 0.0,
+      "trendLabel": "hot",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "codex",
+        "llm",
+        "prompt",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2026-02-22T13:51:44Z",
+      "pushedAt": "2026-11-09T07:33:42Z",
+      "likes": 0,
+      "rank": 41
     },
     {
       "id": "kevinpbuckley__vibeue",
@@ -1830,7 +1975,7 @@
       "createdAt": "2025-09-12T14:25:35Z",
       "pushedAt": "2026-11-11T05:47:08Z",
       "likes": 0,
-      "rank": 39
+      "rank": 42
     },
     {
       "id": "brianpetro__obsidian-smart-connections",
@@ -1875,7 +2020,57 @@
       "createdAt": "2022-12-26T20:21:13Z",
       "pushedAt": "2026-11-27T20:45:08Z",
       "likes": 0,
-      "rank": 40
+      "rank": 43
+    },
+    {
+      "id": "zhnt__loushang",
+      "repo": "zhnt/loushang",
+      "name": "loushang",
+      "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance, traceable delivery, and provider routing for GPT, Claude, DeepSeek…",
+      "url": "https://github.com/zhnt/loushang",
+      "stars": 2109,
+      "forks": 330,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-harness",
+        "agentic",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "agent harness",
+        "agentic",
+        "AI"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/zhnt/loushang",
+      "coverHeight": 179,
+      "coverColor": "#624237",
+      "score": 119.3,
+      "starsDelta": 2,
+      "starsPerDay": 0.2,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "ai-native",
+        "claude",
+        "codex",
+        "deepseek",
+        "gpt"
+      ],
+      "sourceQuery": "vibe-coding-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-05-29T17:25:11Z",
+      "pushedAt": "2026-12-07T02:30:50Z",
+      "likes": 0,
+      "rank": 44
     },
     {
       "id": "every-app__open-seo",
@@ -1919,7 +2114,7 @@
       "createdAt": "2026-02-27T18:57:41Z",
       "pushedAt": "2026-10-26T23:51:52Z",
       "likes": 0,
-      "rank": 41
+      "rank": 45
     },
     {
       "id": "octane0411__open-vibe-island",
@@ -1966,57 +2161,7 @@
       "createdAt": "2026-04-02T03:37:49Z",
       "pushedAt": "2026-11-19T09:44:05Z",
       "likes": 0,
-      "rank": 42
-    },
-    {
-      "id": "zhnt__loushang",
-      "repo": "zhnt/loushang",
-      "name": "loushang",
-      "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance, traceable delivery, and provider routing for GPT, Claude, DeepSeek…",
-      "url": "https://github.com/zhnt/loushang",
-      "stars": 2107,
-      "forks": 330,
-      "language": "Python",
-      "topics": [
-        "agent",
-        "agent-harness",
-        "agentic",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "agent harness",
-        "agentic",
-        "AI"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/zhnt/loushang",
-      "coverHeight": 179,
-      "coverColor": "#624237",
-      "score": 117.7,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
-      "aiSignals": [
-        "agent",
-        "agentic",
-        "ai",
-        "ai-native",
-        "claude",
-        "codex",
-        "deepseek",
-        "gpt"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-05-29T17:25:11Z",
-      "pushedAt": "2026-11-27T11:10:11Z",
-      "likes": 0,
-      "rank": 43
+      "rank": 46
     },
     {
       "id": "agent-sh__agentsys",
@@ -2065,7 +2210,55 @@
       "createdAt": "2026-01-15T09:33:05Z",
       "pushedAt": "2026-10-18T21:32:38Z",
       "likes": 0,
-      "rank": 44
+      "rank": 47
+    },
+    {
+      "id": "khazp__vibe-coding-prompt-template",
+      "repo": "KhazP/vibe-coding-prompt-template",
+      "name": "vibe-coding-prompt-template",
+      "description": "Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs",
+      "url": "https://github.com/KhazP/vibe-coding-prompt-template",
+      "stars": 3291,
+      "forks": 390,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-workflow",
+        "beginner-friendly",
+        "chatgpt",
+        "claude-code",
+        "code-quality",
+        "cursor",
+        "developer-tools"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "ai agents",
+        "ai workflow",
+        "beginner friendly"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/KhazP/vibe-coding-prompt-template",
+      "coverHeight": 224,
+      "coverColor": "#624237",
+      "score": 117.2,
+      "starsDelta": 1,
+      "starsPerDay": 0.5,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "ai",
+        "claude",
+        "gemini",
+        "llm",
+        "prompt",
+        "vibe"
+      ],
+      "sourceQuery": "vibe-coding-hot",
+      "searchMode": "stars",
+      "createdAt": "2025-04-14T17:27:16Z",
+      "pushedAt": "2026-11-17T15:52:43Z",
+      "likes": 0,
+      "rank": 48
     },
     {
       "id": "phuryn__pm-skills",
@@ -2105,7 +2298,7 @@
       "createdAt": "2026-03-01T23:33:44Z",
       "pushedAt": "2026-09-14T21:15:33Z",
       "likes": 0,
-      "rank": 45
+      "rank": 49
     },
     {
       "id": "chaterm__chaterm",
@@ -2151,7 +2344,7 @@
       "createdAt": "2025-04-14T04:19:01Z",
       "pushedAt": "2026-12-04T11:04:39Z",
       "likes": 0,
-      "rank": 46
+      "rank": 50
     },
     {
       "id": "ok-oldking__ok-script",
@@ -2197,7 +2390,7 @@
       "createdAt": "2023-12-16T16:32:05Z",
       "pushedAt": "2026-12-06T17:05:52Z",
       "likes": 0,
-      "rank": 47
+      "rank": 51
     },
     {
       "id": "guokaigdg__animal-island-ui",
@@ -2239,7 +2432,7 @@
       "createdAt": "2026-04-12T16:53:42Z",
       "pushedAt": "2026-12-03T13:16:23Z",
       "likes": 0,
-      "rank": 48
+      "rank": 52
     },
     {
       "id": "iblai__vibe",
@@ -2289,7 +2482,7 @@
       "createdAt": "2026-03-27T23:48:36Z",
       "pushedAt": "2026-11-12T17:46:55Z",
       "likes": 0,
-      "rank": 49
+      "rank": 53
     },
     {
       "id": "dyoshikawa__rulesync",
@@ -2333,7 +2526,7 @@
       "createdAt": "2025-06-18T13:27:05Z",
       "pushedAt": "2026-11-25T07:18:35Z",
       "likes": 0,
-      "rank": 50
+      "rank": 54
     },
     {
       "id": "marvkr__better-design",
@@ -2378,7 +2571,7 @@
       "createdAt": "2026-05-05T20:01:56Z",
       "pushedAt": "2026-11-23T00:57:18Z",
       "likes": 0,
-      "rank": 51,
+      "rank": 55,
       "starsDelta": 4,
       "starsPerDay": 1.5,
       "trendLabel": "rising",
@@ -2431,7 +2624,7 @@
       "createdAt": "2026-10-07T04:14:39Z",
       "pushedAt": "2026-10-27T14:51:18Z",
       "likes": 0,
-      "rank": 52
+      "rank": 56
     },
     {
       "id": "swanhubx__swanlab",
@@ -2475,7 +2668,7 @@
       "createdAt": "2023-11-24T08:54:45Z",
       "pushedAt": "2026-11-10T03:24:34Z",
       "likes": 0,
-      "rank": 53
+      "rank": 57
     },
     {
       "id": "vibex-ai__vibex",
@@ -2524,7 +2717,7 @@
       "createdAt": "2026-07-30T08:33:46Z",
       "pushedAt": "2026-12-06T11:27:22Z",
       "likes": 0,
-      "rank": 54
+      "rank": 58
     },
     {
       "id": "wondelai__skills",
@@ -2570,7 +2763,7 @@
       "createdAt": "2026-01-29T13:54:15Z",
       "pushedAt": "2026-11-21T19:03:39Z",
       "likes": 0,
-      "rank": 55
+      "rank": 59
     },
     {
       "id": "kbwo__ccmanager",
@@ -2619,7 +2812,7 @@
       "createdAt": "2025-06-07T12:41:22Z",
       "pushedAt": "2026-10-18T08:01:17Z",
       "likes": 0,
-      "rank": 56
+      "rank": 60
     },
     {
       "id": "tninja__ai-code-interface.el",
@@ -2668,7 +2861,7 @@
       "createdAt": "2025-07-19T02:48:03Z",
       "pushedAt": "2026-11-14T05:06:43Z",
       "likes": 0,
-      "rank": 57
+      "rank": 61
     },
     {
       "id": "dojocodinglabs__remotion-superpowers",
@@ -2718,7 +2911,7 @@
       "createdAt": "2026-02-09T03:23:03Z",
       "pushedAt": "2026-12-06T04:45:40Z",
       "likes": 0,
-      "rank": 58
+      "rank": 62
     },
     {
       "id": "marcusquinn__aidevops",
@@ -2764,7 +2957,7 @@
       "createdAt": "2025-11-09T05:15:11Z",
       "pushedAt": "2026-12-06T11:51:10Z",
       "likes": 0,
-      "rank": 59
+      "rank": 63
     },
     {
       "id": "decolua__9remote",
@@ -2814,7 +3007,7 @@
       "createdAt": "2026-04-18T08:55:52Z",
       "pushedAt": "2026-09-20T10:38:44Z",
       "likes": 0,
-      "rank": 60
+      "rank": 64
     },
     {
       "id": "campfirein__byterover-cli",
@@ -2861,7 +3054,7 @@
       "createdAt": "2025-06-19T22:40:22Z",
       "pushedAt": "2026-06-25T17:00:57Z",
       "likes": 0,
-      "rank": 61
+      "rank": 65
     },
     {
       "id": "polterguy__magic",
@@ -2907,7 +3100,7 @@
       "createdAt": "2019-03-16T04:57:01Z",
       "pushedAt": "2026-12-06T10:29:05Z",
       "likes": 0,
-      "rank": 62
+      "rank": 66
     },
     {
       "id": "huangwb8__chineseresearchlatex",
@@ -2953,7 +3146,7 @@
       "createdAt": "2024-02-12T18:29:19Z",
       "pushedAt": "2026-11-01T05:22:31Z",
       "likes": 0,
-      "rank": 63
+      "rank": 67
     },
     {
       "id": "cabloy__cabloy",
@@ -3000,7 +3193,7 @@
       "createdAt": "2018-01-14T05:13:19Z",
       "pushedAt": "2026-12-05T10:43:33Z",
       "likes": 0,
-      "rank": 64
+      "rank": 68
     },
     {
       "id": "vibeeval__vibecosystem",
@@ -3049,7 +3242,7 @@
       "createdAt": "2026-03-14T11:57:55Z",
       "pushedAt": "2026-11-11T23:44:40Z",
       "likes": 0,
-      "rank": 65
+      "rank": 69
     },
     {
       "id": "bitjaru__styleseed",
@@ -3096,7 +3289,7 @@
       "createdAt": "2026-04-07T02:32:20Z",
       "pushedAt": "2026-11-05T06:41:03Z",
       "likes": 0,
-      "rank": 66
+      "rank": 70
     },
     {
       "id": "amantus-ai__vibetunnel",
@@ -3135,7 +3328,7 @@
       "createdAt": "2025-06-15T17:56:11Z",
       "pushedAt": "2026-08-05T19:25:41Z",
       "likes": 0,
-      "rank": 67
+      "rank": 71
     },
     {
       "id": "hanshuaikang__nezha",
@@ -3181,7 +3374,7 @@
       "createdAt": "2026-03-22T15:13:11Z",
       "pushedAt": "2026-09-17T15:32:45Z",
       "likes": 0,
-      "rank": 68
+      "rank": 72
     },
     {
       "id": "silexlabs__silex",
@@ -3224,7 +3417,7 @@
       "createdAt": "2013-09-29T10:22:10Z",
       "pushedAt": "2026-12-04T08:41:17Z",
       "likes": 0,
-      "rank": 69
+      "rank": 73
     },
     {
       "id": "timmyy123__llm-hub",
@@ -3270,7 +3463,7 @@
       "createdAt": "2025-07-08T09:40:31Z",
       "pushedAt": "2026-10-21T11:10:12Z",
       "likes": 0,
-      "rank": 70
+      "rank": 74
     },
     {
       "id": "meodai__skill.color-expert",
@@ -3315,7 +3508,7 @@
       "createdAt": "2026-03-22T17:09:18Z",
       "pushedAt": "2026-10-21T11:14:09Z",
       "likes": 0,
-      "rank": 71
+      "rank": 75
     },
     {
       "id": "aerovato__container",
@@ -3365,7 +3558,7 @@
       "createdAt": "2026-01-08T14:50:55Z",
       "pushedAt": "2026-10-23T04:08:31Z",
       "likes": 0,
-      "rank": 72
+      "rank": 76
     },
     {
       "id": "withkynam__vibecode-pro-max-kit",
@@ -3415,7 +3608,7 @@
       "createdAt": "2026-05-27T05:46:25Z",
       "pushedAt": "2026-06-21T08:31:44Z",
       "likes": 0,
-      "rank": 73
+      "rank": 77
     },
     {
       "id": "agnosticui__agnosticui",
@@ -3457,7 +3650,7 @@
       "createdAt": "2020-09-07T21:03:08Z",
       "pushedAt": "2026-11-30T18:33:28Z",
       "likes": 0,
-      "rank": 74,
+      "rank": 78,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -3505,7 +3698,7 @@
       "createdAt": "2026-11-03T11:24:44Z",
       "pushedAt": "2026-12-06T09:56:02Z",
       "likes": 0,
-      "rank": 75
+      "rank": 79
     },
     {
       "id": "49-agents__49-ide",
@@ -3549,7 +3742,7 @@
       "createdAt": "2026-02-27T02:28:57Z",
       "pushedAt": "2026-10-01T23:36:55Z",
       "likes": 0,
-      "rank": 76
+      "rank": 80
     },
     {
       "id": "devcxl__mattpocock-skills-zh",
@@ -3591,7 +3784,7 @@
       "createdAt": "2026-06-12T10:14:10Z",
       "pushedAt": "2026-11-27T20:10:58Z",
       "likes": 0,
-      "rank": 77
+      "rank": 81
     },
     {
       "id": "vcmf__dim0",
@@ -3632,7 +3825,7 @@
       "createdAt": "2026-03-20T19:42:54Z",
       "pushedAt": "2026-11-18T22:32:42Z",
       "likes": 0,
-      "rank": 78,
+      "rank": 82,
       "starsDelta": 3,
       "starsPerDay": 2.9,
       "trendLabel": "rising",
@@ -3680,7 +3873,7 @@
       "createdAt": "2026-02-27T02:28:57Z",
       "pushedAt": "2026-10-01T23:36:55Z",
       "likes": 0,
-      "rank": 79
+      "rank": 83
     },
     {
       "id": "markfulton__nanobananaeditor",
@@ -3724,7 +3917,7 @@
       "createdAt": "2025-08-31T08:04:53Z",
       "pushedAt": "2026-10-07T13:31:05Z",
       "likes": 0,
-      "rank": 80
+      "rank": 84
     },
     {
       "id": "nxtg-ai__forge-orchestrator",
@@ -3773,7 +3966,7 @@
       "createdAt": "2026-02-09T05:47:53Z",
       "pushedAt": "2026-10-14T00:14:41Z",
       "likes": 0,
-      "rank": 81
+      "rank": 85
     },
     {
       "id": "receptron__mulmoterminal",
@@ -3821,7 +4014,7 @@
       "createdAt": "2026-06-14T12:39:37Z",
       "pushedAt": "2026-12-06T11:24:47Z",
       "likes": 0,
-      "rank": 82
+      "rank": 86
     },
     {
       "id": "gonzaroman__acornix",
@@ -3871,7 +4064,7 @@
       "createdAt": "2026-02-11T16:07:44Z",
       "pushedAt": "2026-10-18T15:22:33Z",
       "likes": 0,
-      "rank": 83
+      "rank": 87
     },
     {
       "id": "footprintai__containarium",
@@ -3919,7 +4112,7 @@
       "createdAt": "2025-12-28T23:58:47Z",
       "pushedAt": "2026-12-06T11:47:44Z",
       "likes": 0,
-      "rank": 84
+      "rank": 88
     },
     {
       "id": "comarkdown__comark",
@@ -3964,7 +4157,7 @@
       "createdAt": "2026-01-22T15:50:54Z",
       "pushedAt": "2026-12-03T17:08:34Z",
       "likes": 0,
-      "rank": 85
+      "rank": 89
     },
     {
       "id": "cloveric__tarobird",
@@ -4013,7 +4206,7 @@
       "createdAt": "2026-11-05T00:22:56Z",
       "pushedAt": "2026-11-20T19:46:47Z",
       "likes": 0,
-      "rank": 86
+      "rank": 90
     },
     {
       "id": "willoscar__research-units-pipeline-skills",
@@ -4060,7 +4253,7 @@
       "createdAt": "2026-01-07T16:39:03Z",
       "pushedAt": "2026-10-05T10:16:43Z",
       "likes": 0,
-      "rank": 87
+      "rank": 91
     },
     {
       "id": "houyanchao__chatgpt-gemini-timeline",
@@ -4106,7 +4299,7 @@
       "createdAt": "2025-10-11T14:21:46Z",
       "pushedAt": "2026-12-03T15:58:09Z",
       "likes": 0,
-      "rank": 88
+      "rank": 92
     },
     {
       "id": "ideaplexa__voicetypr",
@@ -4150,7 +4343,7 @@
       "createdAt": "2025-07-06T18:32:58Z",
       "pushedAt": "2026-09-29T21:40:54Z",
       "likes": 0,
-      "rank": 89
+      "rank": 93
     },
     {
       "id": "zseven-w__rish-app",
@@ -4199,7 +4392,7 @@
       "createdAt": "2026-08-25T16:27:20Z",
       "pushedAt": "2026-11-09T17:11:48Z",
       "likes": 0,
-      "rank": 90
+      "rank": 94
     },
     {
       "id": "xiaolai__vmark",
@@ -4231,7 +4424,7 @@
       "createdAt": "2026-01-03T08:43:24Z",
       "pushedAt": "2026-11-28T23:15:18Z",
       "likes": 0,
-      "rank": 91
+      "rank": 95
     },
     {
       "id": "paladini__harness-score",
@@ -4276,7 +4469,7 @@
       "createdAt": "2026-07-11T03:25:42Z",
       "pushedAt": "2026-10-05T14:35:48Z",
       "likes": 0,
-      "rank": 92
+      "rank": 96
     },
     {
       "id": "jacob-bd__perplexity-web-mcp",
@@ -4312,7 +4505,7 @@
       "createdAt": "2026-02-04T01:26:17Z",
       "pushedAt": "2026-09-29T21:30:04Z",
       "likes": 0,
-      "rank": 93
+      "rank": 97
     },
     {
       "id": "funny-vibes__agent-vibes",
@@ -4360,7 +4553,7 @@
       "createdAt": "2026-03-08T00:46:59Z",
       "pushedAt": "2026-10-05T12:52:25Z",
       "likes": 0,
-      "rank": 94
+      "rank": 98
     },
     {
       "id": "anton-abyzov__specweave",
@@ -4408,7 +4601,7 @@
       "createdAt": "2025-10-25T21:31:34Z",
       "pushedAt": "2026-11-28T22:12:54Z",
       "likes": 0,
-      "rank": 95
+      "rank": 99
     },
     {
       "id": "mohi-devhub__antivibe",
@@ -4452,7 +4645,7 @@
       "createdAt": "2026-04-10T18:07:20Z",
       "pushedAt": "2026-07-31T10:26:47Z",
       "likes": 0,
-      "rank": 96
+      "rank": 100
     },
     {
       "id": "jaycrl__mobilevc",
@@ -4496,7 +4689,7 @@
       "createdAt": "2026-03-19T00:11:15Z",
       "pushedAt": "2026-11-16T20:51:11Z",
       "likes": 0,
-      "rank": 97
+      "rank": 101
     },
     {
       "id": "ryantsai__kkterm",
@@ -4541,7 +4734,7 @@
       "createdAt": "2026-05-01T03:11:04Z",
       "pushedAt": "2026-10-05T14:13:58Z",
       "likes": 0,
-      "rank": 98
+      "rank": 102
     },
     {
       "id": "leowzz__axonkey",
@@ -4587,7 +4780,7 @@
       "createdAt": "2026-08-23T11:06:14Z",
       "pushedAt": "2026-12-05T10:32:22Z",
       "likes": 0,
-      "rank": 99
+      "rank": 103
     },
     {
       "id": "thomwebb__gac",
@@ -4634,7 +4827,7 @@
       "createdAt": "2024-12-12T02:41:28Z",
       "pushedAt": "2026-10-19T15:21:56Z",
       "likes": 0,
-      "rank": 100
+      "rank": 104
     },
     {
       "id": "roedyrustam__vibes-plug",
@@ -4683,7 +4876,7 @@
       "createdAt": "2026-05-21T21:03:29Z",
       "pushedAt": "2026-09-30T19:35:36Z",
       "likes": 0,
-      "rank": 101
+      "rank": 105
     },
     {
       "id": "mobilereality__mdma",
@@ -4731,7 +4924,7 @@
       "createdAt": "2026-03-04T15:18:17Z",
       "pushedAt": "2026-11-25T12:57:18Z",
       "likes": 0,
-      "rank": 102
+      "rank": 106
     },
     {
       "id": "thibautrey__multivibe",
@@ -4780,7 +4973,7 @@
       "createdAt": "2026-02-27T08:56:16Z",
       "pushedAt": "2026-12-04T08:42:09Z",
       "likes": 0,
-      "rank": 103
+      "rank": 107
     },
     {
       "id": "the911fund__skill-of-skills",
@@ -4827,7 +5020,7 @@
       "createdAt": "2026-01-23T02:43:56Z",
       "pushedAt": "2026-12-04T09:25:04Z",
       "likes": 0,
-      "rank": 104
+      "rank": 108
     },
     {
       "id": "digipulse-engineering__gaai-framework",
@@ -4875,7 +5068,7 @@
       "createdAt": "2026-02-07T16:24:30Z",
       "pushedAt": "2026-10-28T19:02:27Z",
       "likes": 0,
-      "rank": 105
+      "rank": 109
     },
     {
       "id": "gkaria__vibe-learn",
@@ -4923,7 +5116,7 @@
       "createdAt": "2026-03-17T23:55:33Z",
       "pushedAt": "2026-10-17T10:16:33Z",
       "likes": 0,
-      "rank": 106
+      "rank": 110
     },
     {
       "id": "mindlab-research__dsh-generative-ui",
@@ -4968,7 +5161,7 @@
       "createdAt": "2026-08-20T10:38:25Z",
       "pushedAt": "2026-12-01T01:55:35Z",
       "likes": 0,
-      "rank": 107
+      "rank": 111
     },
     {
       "id": "anteloc__ldraw-nova",
@@ -5013,7 +5206,7 @@
       "createdAt": "2026-09-23T18:08:25Z",
       "pushedAt": "2026-10-19T23:25:19Z",
       "likes": 0,
-      "rank": 108
+      "rank": 112
     },
     {
       "id": "xu123-bob__baize",
@@ -5058,7 +5251,7 @@
       "createdAt": "2026-09-12T05:17:38Z",
       "pushedAt": "2026-09-17T04:09:22Z",
       "likes": 0,
-      "rank": 109
+      "rank": 113
     },
     {
       "id": "receptron__mulmochat",
@@ -5103,7 +5296,7 @@
       "createdAt": "2025-09-13T21:25:04Z",
       "pushedAt": "2026-12-06T01:05:21Z",
       "likes": 0,
-      "rank": 110
+      "rank": 114
     },
     {
       "id": "handmux__handmux",
@@ -5150,7 +5343,7 @@
       "createdAt": "2026-06-28T07:20:33Z",
       "pushedAt": "2026-10-10T09:15:24Z",
       "likes": 0,
-      "rank": 111
+      "rank": 115
     },
     {
       "id": "bearlike__assistant",
@@ -5200,7 +5393,7 @@
       "createdAt": "2024-05-02T05:13:24Z",
       "pushedAt": "2026-11-13T16:42:32Z",
       "likes": 0,
-      "rank": 112
+      "rank": 116
     },
     {
       "id": "di-sukharev__vibe",
@@ -5233,7 +5426,7 @@
       "createdAt": "2026-05-12T11:16:15Z",
       "pushedAt": "2026-09-26T20:57:31Z",
       "likes": 0,
-      "rank": 113
+      "rank": 117
     },
     {
       "id": "tim-today__tim-agent",
@@ -5280,7 +5473,7 @@
       "createdAt": "2026-10-02T03:32:43Z",
       "pushedAt": "2026-11-04T05:49:25Z",
       "likes": 0,
-      "rank": 114
+      "rank": 118
     },
     {
       "id": "dliedke__claudecodeextension",
@@ -5327,7 +5520,7 @@
       "createdAt": "2025-09-27T00:54:32Z",
       "pushedAt": "2026-10-16T20:13:46Z",
       "likes": 0,
-      "rank": 115
+      "rank": 119
     },
     {
       "id": "edison7009__coffee-cli",
@@ -5368,7 +5561,7 @@
       "createdAt": "2026-04-08T14:52:49Z",
       "pushedAt": "2026-11-16T06:04:01Z",
       "likes": 0,
-      "rank": 116
+      "rank": 120
     },
     {
       "id": "moi-computer__moi",
@@ -5410,7 +5603,7 @@
       "createdAt": "2026-03-07T12:09:57Z",
       "pushedAt": "2026-12-05T01:11:17Z",
       "likes": 0,
-      "rank": 117
+      "rank": 121
     },
     {
       "id": "pengyue-polaron__deepseek-harness-genui",
@@ -5455,7 +5648,7 @@
       "createdAt": "2026-08-14T20:28:02Z",
       "pushedAt": "2026-12-06T04:04:57Z",
       "likes": 0,
-      "rank": 118
+      "rank": 122
     },
     {
       "id": "neuraliying__awesome-agent-harnesses",
@@ -5503,7 +5696,7 @@
       "createdAt": "2026-07-02T17:04:38Z",
       "pushedAt": "2026-11-22T18:11:16Z",
       "likes": 0,
-      "rank": 119
+      "rank": 123
     },
     {
       "id": "rizukirr__no-vibe",
@@ -5551,7 +5744,7 @@
       "createdAt": "2026-04-09T16:08:42Z",
       "pushedAt": "2026-10-29T17:50:35Z",
       "likes": 0,
-      "rank": 120
+      "rank": 124
     },
     {
       "id": "molefrog__moi",
@@ -5589,7 +5782,7 @@
       "createdAt": "2026-03-07T12:09:57Z",
       "pushedAt": "2026-11-08T10:13:22Z",
       "likes": 0,
-      "rank": 121,
+      "rank": 125,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -5626,7 +5819,7 @@
       "createdAt": "2026-02-27T11:26:28Z",
       "pushedAt": "2026-10-26T04:07:46Z",
       "likes": 0,
-      "rank": 122
+      "rank": 126
     },
     {
       "id": "mustbesimo__web-design-studio",
@@ -5672,7 +5865,7 @@
       "createdAt": "2026-05-30T07:01:42Z",
       "pushedAt": "2026-12-06T11:18:57Z",
       "likes": 0,
-      "rank": 123
+      "rank": 127
     },
     {
       "id": "sujalxplores__v0.diy",
@@ -5717,7 +5910,7 @@
       "createdAt": "2024-12-14T06:50:44Z",
       "pushedAt": "2026-12-05T05:49:21Z",
       "likes": 0,
-      "rank": 124
+      "rank": 128
     },
     {
       "id": "baidu__cosui",
@@ -5763,7 +5956,7 @@
       "createdAt": "2025-12-16T02:47:22Z",
       "pushedAt": "2026-11-24T09:28:23Z",
       "likes": 0,
-      "rank": 125
+      "rank": 129
     },
     {
       "id": "ccharlie-xiu__wuch-ai",
@@ -5809,7 +6002,7 @@
       "createdAt": "2026-10-20T08:50:56Z",
       "pushedAt": "2026-12-01T01:42:11Z",
       "likes": 0,
-      "rank": 126
+      "rank": 130
     },
     {
       "id": "ghostapp-ai__ghost",
@@ -5855,7 +6048,7 @@
       "createdAt": "2026-02-20T14:18:33Z",
       "pushedAt": "2026-11-15T13:22:29Z",
       "likes": 0,
-      "rank": 127
+      "rank": 131
     },
     {
       "id": "ggui-ai__ggui",
@@ -5903,7 +6096,7 @@
       "createdAt": "2026-03-23T13:35:41Z",
       "pushedAt": "2026-11-10T04:02:34Z",
       "likes": 0,
-      "rank": 128
+      "rank": 132
     },
     {
       "id": "legioncodeinc__vibe-coding-tools",
@@ -5950,7 +6143,7 @@
       "createdAt": "2026-05-23T13:05:29Z",
       "pushedAt": "2026-09-23T04:18:37Z",
       "likes": 0,
-      "rank": 129
+      "rank": 133
     },
     {
       "id": "oisee__vibing-steampunk",
@@ -5990,7 +6183,7 @@
       "createdAt": "2025-12-01T18:40:26Z",
       "pushedAt": "2026-10-02T17:20:34Z",
       "likes": 0,
-      "rank": 130
+      "rank": 134
     },
     {
       "id": "jiaxuan-tao__vibe-coding-lab",
@@ -6037,7 +6230,7 @@
       "createdAt": "2026-07-05T18:00:18Z",
       "pushedAt": "2026-10-28T19:43:11Z",
       "likes": 0,
-      "rank": 131
+      "rank": 135
     },
     {
       "id": "agents-ui__agents-kit",
@@ -6082,7 +6275,7 @@
       "createdAt": "2025-07-07T18:01:33Z",
       "pushedAt": "2026-09-14T15:27:45Z",
       "likes": 0,
-      "rank": 132
+      "rank": 136
     },
     {
       "id": "sandeshnaroju__ai-skill-engine",
@@ -6130,7 +6323,7 @@
       "createdAt": "2026-08-02T13:25:56Z",
       "pushedAt": "2026-11-17T13:59:01Z",
       "likes": 0,
-      "rank": 133
+      "rank": 137
     },
     {
       "id": "agihunt__blurt",
@@ -6178,7 +6371,7 @@
       "createdAt": "2026-09-25T09:59:27Z",
       "pushedAt": "2026-10-10T09:30:31Z",
       "likes": 0,
-      "rank": 134
+      "rank": 138
     },
     {
       "id": "copilotkit__generative-ui",
@@ -6217,7 +6410,7 @@
       "createdAt": "2026-01-08T14:15:31Z",
       "pushedAt": "2026-03-20T19:55:36Z",
       "likes": 0,
-      "rank": 135
+      "rank": 139
     },
     {
       "id": "007m7__sego-agent",
@@ -6265,7 +6458,7 @@
       "createdAt": "2026-05-20T08:08:10Z",
       "pushedAt": "2026-09-18T16:03:00Z",
       "likes": 0,
-      "rank": 136
+      "rank": 140
     },
     {
       "id": "mirafold__mirafold",
@@ -6314,7 +6507,7 @@
       "createdAt": "2026-07-04T05:53:21Z",
       "pushedAt": "2026-10-03T17:07:43Z",
       "likes": 0,
-      "rank": 137
+      "rank": 141
     },
     {
       "id": "tuo-lei__vibe-replay",
@@ -6361,7 +6554,7 @@
       "createdAt": "2026-03-05T08:24:27Z",
       "pushedAt": "2026-10-23T16:55:24Z",
       "likes": 0,
-      "rank": 138
+      "rank": 142
     },
     {
       "id": "inneraura__hyperweave",
@@ -6407,7 +6600,7 @@
       "createdAt": "2025-10-14T03:17:03Z",
       "pushedAt": "2026-09-15T17:04:22Z",
       "likes": 0,
-      "rank": 139
+      "rank": 143
     },
     {
       "id": "haabe__mycelium",
@@ -6455,7 +6648,7 @@
       "createdAt": "2026-04-07T10:48:02Z",
       "pushedAt": "2026-10-15T10:45:29Z",
       "likes": 0,
-      "rank": 140
+      "rank": 144
     },
     {
       "id": "copilotkit__generative-ui-playground",
@@ -6500,7 +6693,7 @@
       "createdAt": "2026-01-21T13:35:24Z",
       "pushedAt": "2026-10-06T20:57:57Z",
       "likes": 0,
-      "rank": 141
+      "rank": 145
     },
     {
       "id": "othmanadi__openui-forge",
@@ -6548,7 +6741,7 @@
       "createdAt": "2026-03-22T14:50:50Z",
       "pushedAt": "2026-08-03T10:22:21Z",
       "likes": 0,
-      "rank": 142
+      "rank": 146
     },
     {
       "id": "chat2anyllm__awesome-claude-plugins",
@@ -6590,7 +6783,7 @@
       "createdAt": "2025-12-23T00:47:15Z",
       "pushedAt": "2026-10-22T04:10:38Z",
       "likes": 0,
-      "rank": 143
+      "rank": 147
     }
   ]
 }
