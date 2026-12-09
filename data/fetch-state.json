@@ -1,8 +1,88 @@
 {
-  "nextSearch": 4,
-  "runs": 286,
-  "lastRun": "2026-12-08T18:23:00.018127Z",
+  "nextSearch": 0,
+  "runs": 287,
+  "lastRun": "2026-12-09T05:43:41.753410Z",
   "starHistory": {
+    "nocobase/nocobase": {
+      "stars": 25182,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "copilotkit/openbot": {
+      "stars": 14942,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "miurla/morphic": {
+      "stars": 9404,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "shadcn-ui/ui": {
+      "stars": 130292,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "comarkdown/comark": {
+      "stars": 1121,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "agnosticui/agnosticui": {
+      "stars": 835,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "receptron/mulmochat": {
+      "stars": 181,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "builderio/agent-native": {
+      "stars": 7860,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "a2ui-project/a2ui": {
+      "stars": 19567,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "sagarmainkar/hermes-genui": {
+      "stars": 192,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "mindlab-research/dsh-generative-ui": {
+      "stars": 215,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "moi-computer/moi": {
+      "stars": 224,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "marcusquinn/aidevops": {
+      "stars": 483,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "pengyue-polaron/deepseek-harness-genui": {
+      "stars": 129,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "tianma-if/edgeever": {
+      "stars": 4177,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "receptron/mulmoterminal": {
+      "stars": 289,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "vibex-ai/vibex": {
+      "stars": 373,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "baidu/cosui": {
+      "stars": 108,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "akzar1el/mcp-geo": {
+      "stars": 58,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
+    "samuelz12/research-sources": {
+      "stars": 786,
+      "observedAt": "2026-12-09T05:43:38.074180Z"
+    },
     "jetbrains/thinkrail": {
       "stars": 8577,
       "observedAt": "2026-12-08T18:22:55.699974Z"
@@ -13,10 +93,6 @@
     },
     "foryourhealth111-pixel/vibe-skills": {
       "stars": 3863,
-      "observedAt": "2026-12-08T18:22:55.699974Z"
-    },
-    "nocobase/nocobase": {
-      "stars": 25173,
       "observedAt": "2026-12-08T18:22:55.699974Z"
     },
     "upstash/context7": {
@@ -151,64 +227,8 @@
       "stars": 215,
       "observedAt": "2026-12-08T04:22:10.196217Z"
     },
-    "copilotkit/openbot": {
-      "stars": 14832,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "miurla/morphic": {
-      "stars": 9401,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "shadcn-ui/ui": {
-      "stars": 130146,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "comarkdown/comark": {
-      "stars": 1120,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "agnosticui/agnosticui": {
-      "stars": 834,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "receptron/mulmochat": {
-      "stars": 181,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "builderio/agent-native": {
-      "stars": 7857,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "a2ui-project/a2ui": {
-      "stars": 19462,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "sagarmainkar/hermes-genui": {
-      "stars": 184,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "mindlab-research/dsh-generative-ui": {
-      "stars": 215,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "moi-computer/moi": {
-      "stars": 219,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "marcusquinn/aidevops": {
-      "stars": 483,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
     "footprintai/containarium": {
       "stars": 320,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "pengyue-polaron/deepseek-harness-genui": {
-      "stars": 129,
-      "observedAt": "2026-12-07T13:22:29.764534Z"
-    },
-    "tianma-if/edgeever": {
-      "stars": 4107,
       "observedAt": "2026-12-07T13:22:29.764534Z"
     },
     "the911fund/skill-of-skills": {
@@ -227,16 +247,8 @@
       "stars": 3291,
       "observedAt": "2026-12-07T02:32:18.341304Z"
     },
-    "receptron/mulmoterminal": {
-      "stars": 288,
-      "observedAt": "2026-12-06T11:52:33.475829Z"
-    },
     "mustbesimo/web-design-studio": {
       "stars": 60,
-      "observedAt": "2026-12-06T11:52:33.475829Z"
-    },
-    "vibex-ai/vibex": {
-      "stars": 363,
       "observedAt": "2026-12-06T11:52:33.475829Z"
     },
     "polterguy/magic": {
@@ -295,10 +307,6 @@
       "stars": 3052,
       "observedAt": "2026-12-04T09:40:00.984303Z"
     },
-    "baidu/cosui": {
-      "stars": 105,
-      "observedAt": "2026-12-01T16:02:53.670790Z"
-    },
     "vcmf/dim0": {
       "stars": 217,
       "observedAt": "2026-11-30T00:12:53.822598Z"
@@ -334,10 +342,6 @@
     "mangi-11/eta": {
       "stars": 3148,
       "observedAt": "2026-11-25T08:32:06.373978Z"
-    },
-    "akzar1el/mcp-geo": {
-      "stars": 40,
-      "observedAt": "2026-11-24T02:12:04.423225Z"
     },
     "anbeime/skill": {
       "stars": 9843,
