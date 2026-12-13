@@ -1,8 +1,88 @@
 {
-  "nextSearch": 0,
-  "runs": 293,
-  "lastRun": "2026-12-13T05:57:35.128213Z",
+  "nextSearch": 2,
+  "runs": 294,
+  "lastRun": "2026-12-13T21:33:04.000814Z",
   "starHistory": {
+    "jetbrains/thinkrail": {
+      "stars": 8592,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "onlook-dev/onlook": {
+      "stars": 28304,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "foryourhealth111-pixel/vibe-skills": {
+      "stars": 3874,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "chaterm/chaterm": {
+      "stars": 3119,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "vibeeval/vibecosystem": {
+      "stars": 554,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "hanshuaikang/nezha": {
+      "stars": 1903,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "zseven-w/openpencil": {
+      "stars": 7602,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "flipped-aurora/gin-vue-admin": {
+      "stars": 25175,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "zgsm-ai/costrict": {
+      "stars": 4467,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "withkynam/vibecode-pro-max-kit": {
+      "stars": 1192,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "aerovato/container": {
+      "stars": 392,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "willoscar/research-units-pipeline-skills": {
+      "stars": 521,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "funny-vibes/agent-vibes": {
+      "stars": 363,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "ok-oldking/ok-script": {
+      "stars": 904,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "houyanchao/chatgpt-gemini-timeline": {
+      "stars": 485,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "dojocodinglabs/remotion-superpowers": {
+      "stars": 213,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "guokaigdg/animal-island-ui": {
+      "stars": 5280,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "zseven-w/rish-app": {
+      "stars": 164,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "crommaai/crommacode": {
+      "stars": 166,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
+    "49-agents/49-ide": {
+      "stars": 593,
+      "observedAt": "2026-12-13T21:33:01.093525Z"
+    },
     "nocobase/nocobase": {
       "stars": 25256,
       "observedAt": "2026-12-13T05:57:32.243255Z"
@@ -83,18 +163,6 @@
       "stars": 29,
       "observedAt": "2026-12-13T05:57:32.243255Z"
     },
-    "jetbrains/thinkrail": {
-      "stars": 8586,
-      "observedAt": "2026-12-12T14:46:30.091362Z"
-    },
-    "onlook-dev/onlook": {
-      "stars": 28281,
-      "observedAt": "2026-12-12T14:46:30.091362Z"
-    },
-    "foryourhealth111-pixel/vibe-skills": {
-      "stars": 3870,
-      "observedAt": "2026-12-12T14:46:30.091362Z"
-    },
     "upstash/context7": {
       "stars": 66288,
       "observedAt": "2026-12-12T14:46:30.091362Z"
@@ -159,72 +227,8 @@
       "stars": 2109,
       "observedAt": "2026-12-12T14:46:30.091362Z"
     },
-    "chaterm/chaterm": {
-      "stars": 3119,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "vibeeval/vibecosystem": {
-      "stars": 554,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "hanshuaikang/nezha": {
-      "stars": 1903,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "zseven-w/openpencil": {
-      "stars": 7549,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "flipped-aurora/gin-vue-admin": {
-      "stars": 25169,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "zgsm-ai/costrict": {
-      "stars": 4466,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "withkynam/vibecode-pro-max-kit": {
-      "stars": 1191,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "aerovato/container": {
-      "stars": 392,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
     "amantus-ai/vibetunnel": {
       "stars": 4709,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "willoscar/research-units-pipeline-skills": {
-      "stars": 521,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "funny-vibes/agent-vibes": {
-      "stars": 363,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "ok-oldking/ok-script": {
-      "stars": 900,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "houyanchao/chatgpt-gemini-timeline": {
-      "stars": 485,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "dojocodinglabs/remotion-superpowers": {
-      "stars": 206,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "guokaigdg/animal-island-ui": {
-      "stars": 5276,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "zseven-w/rish-app": {
-      "stars": 164,
-      "observedAt": "2026-12-11T23:28:00.216597Z"
-    },
-    "crommaai/crommacode": {
-      "stars": 163,
       "observedAt": "2026-12-11T23:28:00.216597Z"
     },
     "receptron/mulmochat": {
@@ -290,10 +294,6 @@
     "polterguy/magic": {
       "stars": 1257,
       "observedAt": "2026-12-06T11:52:33.475829Z"
-    },
-    "49-agents/49-ide": {
-      "stars": 592,
-      "observedAt": "2026-12-05T20:28:21.940725Z"
     },
     "mobilereality/mdma": {
       "stars": 77,
