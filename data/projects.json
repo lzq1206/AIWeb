@@ -1,116 +1,18 @@
 {
-  "generatedAt": "2026-12-19T05:10:10.404412Z",
+  "generatedAt": "2026-12-19T12:04:30.310300Z",
   "batch": {
     "size": 20,
     "queries": [
-      "vibe-coding-hot",
-      "vibe-coding-rising"
+      "vibe-phrase-rising",
+      "generative-ui-rising"
     ],
     "modes": [
-      "stars",
+      "updated",
       "updated"
     ],
     "window": "pushed since 2026-06-22"
   },
   "items": [
-    {
-      "id": "knowifylab__understand-anything",
-      "repo": "KnowifyLab/Understand-Anything",
-      "name": "Understand-Anything",
-      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot,…",
-      "url": "https://github.com/KnowifyLab/Understand-Anything",
-      "stars": 96976,
-      "forks": 8239,
-      "language": "TypeScript",
-      "topics": [
-        "antigravity-skills",
-        "business-knowledge",
-        "claude-code",
-        "claude-skills",
-        "codebase-analysis",
-        "codex",
-        "codex-skills",
-        "developer-tools-ai-agent"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "antigravity skills",
-        "business knowledge",
-        "claude code"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/KnowifyLab/Understand-Anything",
-      "coverHeight": 266,
-      "coverColor": "#345449",
-      "score": 186.9,
-      "starsDelta": 94,
-      "starsPerDay": 115.1,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "ai",
-        "claude",
-        "codex",
-        "copilot",
-        "gemini",
-        "llm",
-        "vibe"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-03-15T02:30:51Z",
-      "pushedAt": "2026-12-18T12:38:26Z",
-      "likes": 0,
-      "rank": 1
-    },
-    {
-      "id": "nexu-io__open-design",
-      "repo": "nexu-io/open-design",
-      "name": "open-design",
-      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI…",
-      "url": "https://github.com/nexu-io/open-design",
-      "stars": 112744,
-      "forks": 12641,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-design",
-        "byok",
-        "claude-code-for-design",
-        "claude-design",
-        "codex-design",
-        "cursor-design",
-        "deepseek"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "agent skills",
-        "ai design",
-        "byok"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/nexu-io/open-design",
-      "coverHeight": 211,
-      "coverColor": "#5b3d5c",
-      "score": 186.7,
-      "starsDelta": 79,
-      "starsPerDay": 96.7,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "ai",
-        "claude",
-        "codex",
-        "deepseek",
-        "vibe"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-04-28T04:25:20Z",
-      "pushedAt": "2026-12-19T03:40:27Z",
-      "likes": 0,
-      "rank": 2
-    },
     {
       "id": "leonxlnx__taste-skill",
       "repo": "Leonxlnx/taste-skill",
@@ -152,11 +54,60 @@
       "createdAt": "2026-02-19T21:44:05Z",
       "pushedAt": "2026-10-12T19:06:27Z",
       "likes": 0,
-      "rank": 3,
+      "rank": 1,
       "starsDelta": 403,
       "starsPerDay": 406.8,
       "trendLabel": "rising",
       "searchMode": "stars"
+    },
+    {
+      "id": "sickn33__agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 51809,
+      "forks": 7576,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills"
+      ],
+      "category": "Agent",
+      "tags": [
+        "Agent",
+        "agent skills",
+        "agentic skills",
+        "ai agent skills"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+      "coverHeight": 232,
+      "coverColor": "#3f345f",
+      "score": 181.5,
+      "starsDelta": 82,
+      "starsPerDay": 107.2,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "codex",
+        "gemini",
+        "mcp"
+      ],
+      "sourceQuery": "vibe-phrase-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-01-14T17:48:09Z",
+      "pushedAt": "2026-12-19T11:37:44Z",
+      "likes": 0,
+      "rank": 2
     },
     {
       "id": "copilotkit__openbot",
@@ -164,8 +115,8 @@
       "name": "OpenBot",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "url": "https://github.com/CopilotKit/OpenBot",
-      "stars": 16292,
-      "forks": 2061,
+      "stars": 16417,
+      "forks": 2081,
       "language": "TypeScript",
       "topics": [
         "ag-ui",
@@ -186,7 +137,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/CopilotKit/OpenBot",
       "coverHeight": 203,
       "coverColor": "#624237",
-      "score": 167.8,
+      "score": 167.9,
       "aiSignals": [
         "agent",
         "ai",
@@ -195,57 +146,13 @@
       ],
       "sourceQuery": "generative-ui-rising",
       "createdAt": "2026-08-17T00:44:59Z",
-      "pushedAt": "2026-12-18T17:35:09Z",
+      "pushedAt": "2026-12-19T12:02:28Z",
       "likes": 0,
-      "rank": 4,
-      "starsDelta": 365,
-      "starsPerDay": 398.7,
+      "rank": 3,
+      "starsDelta": 125,
+      "starsPerDay": 163.4,
       "trendLabel": "rising",
       "searchMode": "updated"
-    },
-    {
-      "id": "shadcn-ui__ui",
-      "repo": "shadcn-ui/ui",
-      "name": "ui",
-      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-      "url": "https://github.com/shadcn-ui/ui",
-      "stars": 130963,
-      "forks": 11116,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "base-ui",
-        "components",
-        "gen-ui",
-        "generative-ai",
-        "generative-ui",
-        "laravel",
-        "nextjs"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "AI",
-        "base ui",
-        "components"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/shadcn-ui/ui",
-      "coverHeight": 254,
-      "coverColor": "#345449",
-      "score": 166.6,
-      "starsDelta": 75,
-      "starsPerDay": 81.9,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "ai",
-        "generative"
-      ],
-      "sourceQuery": "generative-ui-rising",
-      "searchMode": "updated",
-      "createdAt": "2023-01-04T12:43:27Z",
-      "pushedAt": "2026-12-18T17:26:13Z",
-      "likes": 0,
-      "rank": 5
     },
     {
       "id": "codebuffai__freebuff",
@@ -293,7 +200,51 @@
       "createdAt": "2024-07-09T21:21:56Z",
       "pushedAt": "2026-12-19T04:09:42Z",
       "likes": 0,
-      "rank": 6
+      "rank": 4
+    },
+    {
+      "id": "shadcn-ui__ui",
+      "repo": "shadcn-ui/ui",
+      "name": "ui",
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "url": "https://github.com/shadcn-ui/ui",
+      "stars": 131010,
+      "forks": 11121,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "base-ui",
+        "components",
+        "gen-ui",
+        "generative-ai",
+        "generative-ui",
+        "laravel",
+        "nextjs"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "AI",
+        "base ui",
+        "components"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/shadcn-ui/ui",
+      "coverHeight": 254,
+      "coverColor": "#345449",
+      "score": 164.2,
+      "starsDelta": 47,
+      "starsPerDay": 61.4,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "ai",
+        "generative"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2023-01-04T12:43:27Z",
+      "pushedAt": "2026-12-19T08:16:40Z",
+      "likes": 0,
+      "rank": 5
     },
     {
       "id": "upstash__context7",
@@ -331,7 +282,7 @@
       "createdAt": "2025-03-26T23:40:39Z",
       "pushedAt": "2026-12-18T21:17:19Z",
       "likes": 0,
-      "rank": 7,
+      "rank": 6,
       "starsDelta": 59,
       "starsPerDay": 72.2,
       "trendLabel": "rising",
@@ -378,7 +329,7 @@
       "createdAt": "2025-01-06T22:22:48Z",
       "pushedAt": "2026-10-03T23:20:51Z",
       "likes": 0,
-      "rank": 8,
+      "rank": 7,
       "starsDelta": 724,
       "starsPerDay": 41.1,
       "trendLabel": "rising",
@@ -427,7 +378,7 @@
       "createdAt": "2026-02-17T10:51:46Z",
       "pushedAt": "2026-12-18T10:20:10Z",
       "likes": 0,
-      "rank": 9,
+      "rank": 8,
       "starsDelta": 31,
       "starsPerDay": 34.8,
       "trendLabel": "rising",
@@ -476,7 +427,7 @@
       "createdAt": "2026-01-28T00:42:34Z",
       "pushedAt": "2026-06-23T20:08:19Z",
       "likes": 0,
-      "rank": 10,
+      "rank": 9,
       "starsDelta": 35,
       "starsPerDay": 42.9,
       "trendLabel": "rising",
@@ -529,7 +480,7 @@
       "createdAt": "2026-11-25T10:35:45Z",
       "pushedAt": "2026-12-19T05:09:45Z",
       "likes": 0,
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "anbeime__skill",
@@ -577,7 +528,7 @@
       "createdAt": "2026-02-02T09:12:57Z",
       "pushedAt": "2026-11-24T02:07:57Z",
       "likes": 0,
-      "rank": 12
+      "rank": 11
     },
     {
       "id": "onlook-dev__onlook",
@@ -622,11 +573,57 @@
       "createdAt": "2024-06-25T19:16:02Z",
       "pushedAt": "2026-12-19T01:23:30Z",
       "likes": 0,
-      "rank": 13,
+      "rank": 12,
       "starsDelta": 2,
       "starsPerDay": 6.7,
       "trendLabel": "rising",
       "searchMode": "stars"
+    },
+    {
+      "id": "a2ui-project__a2ui",
+      "repo": "a2ui-project/a2ui",
+      "name": "a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "stars": 19922,
+      "forks": 1586,
+      "language": "TypeScript",
+      "topics": [
+        "a2a",
+        "a2ui",
+        "agent",
+        "angular",
+        "flutter",
+        "generative-ui",
+        "jetpack-compose",
+        "lit"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "a2a",
+        "a2ui",
+        "agent"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/a2ui-project/a2ui",
+      "coverHeight": 167,
+      "coverColor": "#624237",
+      "score": 151.4,
+      "starsDelta": 22,
+      "starsPerDay": 28.8,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "generative",
+        "llm",
+        "mcp"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2025-09-24T23:14:02Z",
+      "pushedAt": "2026-12-19T05:56:49Z",
+      "likes": 0,
+      "rank": 13
     },
     {
       "id": "wonderwhy-er__desktopcommandermcp",
@@ -724,51 +721,48 @@
       "rank": 15
     },
     {
-      "id": "sickn33__agentic-awesome-skills",
-      "repo": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 51727,
-      "forks": 7554,
-      "language": "Python",
+      "id": "nocobase__nocobase",
+      "repo": "nocobase/nocobase",
+      "name": "nocobase",
+      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, an…",
+      "url": "https://github.com/nocobase/nocobase",
+      "stars": 25311,
+      "forks": 2998,
+      "language": "TypeScript",
       "topics": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills"
+        "admin-dashboard",
+        "agent-harness",
+        "agent-orchestration",
+        "ai-governance",
+        "ai-tools",
+        "coding-agent",
+        "crm",
+        "deepseek-harness"
       ],
       "category": "Agent",
       "tags": [
         "Agent",
-        "agent skills",
-        "agentic skills",
-        "ai agent skills"
+        "admin dashboard",
+        "agent harness",
+        "agent orchestration"
       ],
-      "thumbnail": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-      "coverHeight": 232,
-      "coverColor": "#3f345f",
-      "score": 142.8,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
+      "thumbnail": "https://opengraph.githubassets.com/1/nocobase/nocobase",
+      "coverHeight": 171,
+      "coverColor": "#214b4c",
+      "score": 146.4,
+      "starsDelta": 2,
+      "starsPerDay": 7.0,
+      "trendLabel": "rising",
       "aiSignals": [
         "agent",
-        "agentic",
         "ai",
-        "claude",
-        "codex",
-        "gemini",
-        "mcp"
+        "deepseek",
+        "vibe"
       ],
       "sourceQuery": "vibe-phrase-rising",
       "searchMode": "updated",
-      "createdAt": "2026-01-14T17:48:09Z",
-      "pushedAt": "2026-12-18T17:34:23Z",
+      "createdAt": "2020-10-24T07:27:48Z",
+      "pushedAt": "2026-12-19T12:01:14Z",
       "likes": 0,
       "rank": 16
     },
@@ -1057,52 +1051,6 @@
       "rank": 22
     },
     {
-      "id": "nocobase__nocobase",
-      "repo": "nocobase/nocobase",
-      "name": "nocobase",
-      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, an…",
-      "url": "https://github.com/nocobase/nocobase",
-      "stars": 25309,
-      "forks": 2998,
-      "language": "TypeScript",
-      "topics": [
-        "admin-dashboard",
-        "agent-harness",
-        "agent-orchestration",
-        "ai-governance",
-        "ai-tools",
-        "coding-agent",
-        "crm",
-        "deepseek-harness"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "admin dashboard",
-        "agent harness",
-        "agent orchestration"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/nocobase/nocobase",
-      "coverHeight": 171,
-      "coverColor": "#214b4c",
-      "score": 135.8,
-      "starsDelta": 1,
-      "starsPerDay": 1.2,
-      "trendLabel": "rising",
-      "aiSignals": [
-        "agent",
-        "ai",
-        "deepseek",
-        "vibe"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2020-10-24T07:27:48Z",
-      "pushedAt": "2026-12-19T05:04:11Z",
-      "likes": 0,
-      "rank": 23
-    },
-    {
       "id": "sylinko__everywhere",
       "repo": "Sylinko/Everywhere",
       "name": "Everywhere",
@@ -1149,7 +1097,7 @@
       "createdAt": "2025-04-23T08:19:33Z",
       "pushedAt": "2026-12-04T09:16:37Z",
       "likes": 0,
-      "rank": 24
+      "rank": 23
     },
     {
       "id": "agent-of-empires__agent-of-empires",
@@ -1199,7 +1147,7 @@
       "createdAt": "2026-01-09T17:23:31Z",
       "pushedAt": "2026-12-19T04:15:08Z",
       "likes": 0,
-      "rank": 25
+      "rank": 24
     },
     {
       "id": "tiann__hapi",
@@ -1244,7 +1192,7 @@
       "createdAt": "2025-12-24T10:44:41Z",
       "pushedAt": "2026-11-11T05:10:42Z",
       "likes": 0,
-      "rank": 26
+      "rank": 25
     },
     {
       "id": "edison7009__echobird",
@@ -1290,7 +1238,7 @@
       "createdAt": "2026-02-15T12:36:33Z",
       "pushedAt": "2026-10-24T22:31:57Z",
       "likes": 0,
-      "rank": 27
+      "rank": 26
     },
     {
       "id": "jacob-bd__gemini-notebook-mcp-cli",
@@ -1327,7 +1275,7 @@
       "createdAt": "2025-12-23T02:07:42Z",
       "pushedAt": "2026-10-02T17:15:50Z",
       "likes": 0,
-      "rank": 28
+      "rank": 27
     },
     {
       "id": "mangi-11__eta",
@@ -1372,7 +1320,7 @@
       "createdAt": "2026-03-26T16:07:24Z",
       "pushedAt": "2026-11-25T08:14:06Z",
       "likes": 0,
-      "rank": 29
+      "rank": 28
     },
     {
       "id": "open-kitty__spec-kitty",
@@ -1421,7 +1369,7 @@
       "createdAt": "2025-10-09T12:29:47Z",
       "pushedAt": "2026-12-17T19:33:17Z",
       "likes": 0,
-      "rank": 30
+      "rank": 29
     },
     {
       "id": "smtg-ai__claude-squad",
@@ -1464,7 +1412,7 @@
       "createdAt": "2025-03-09T20:00:41Z",
       "pushedAt": "2026-11-13T13:13:11Z",
       "likes": 0,
-      "rank": 31
+      "rank": 30
     },
     {
       "id": "spacering-net__codeg",
@@ -1512,7 +1460,7 @@
       "createdAt": "2026-02-09T09:22:50Z",
       "pushedAt": "2026-12-19T03:51:16Z",
       "likes": 0,
-      "rank": 32
+      "rank": 31
     },
     {
       "id": "cattmonkey__chaosintelligence",
@@ -1559,7 +1507,7 @@
       "createdAt": "2026-10-23T13:04:31Z",
       "pushedAt": "2026-10-24T16:30:44Z",
       "likes": 0,
-      "rank": 33
+      "rank": 32
     },
     {
       "id": "herdodp__snapgent-connector",
@@ -1606,6 +1554,53 @@
       "searchMode": "updated",
       "createdAt": "2026-10-22T23:09:29Z",
       "pushedAt": "2026-11-20T20:15:51Z",
+      "likes": 0,
+      "rank": 33
+    },
+    {
+      "id": "builderio__agent-native",
+      "repo": "BuilderIO/agent-native",
+      "name": "agent-native",
+      "description": "A framework for building agentic apps",
+      "url": "https://github.com/BuilderIO/agent-native",
+      "stars": 7886,
+      "forks": 743,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "agent-native",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "framework",
+        "generative-ui"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "agent framework",
+        "agent native",
+        "agentic ai"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/BuilderIO/agent-native",
+      "coverHeight": 193,
+      "coverColor": "#5b3d5c",
+      "score": 125.0,
+      "starsDelta": 1,
+      "starsPerDay": 1.3,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "generative",
+        "mcp"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-03-12T14:57:10Z",
+      "pushedAt": "2026-12-19T11:59:33Z",
       "likes": 0,
       "rank": 34
     },
@@ -2166,55 +2161,6 @@
       "rank": 46
     },
     {
-      "id": "tutti-os__tutti",
-      "repo": "tutti-os/tutti",
-      "name": "tutti",
-      "description": "Where people and agents build in tune.",
-      "url": "https://github.com/tutti-os/tutti",
-      "stars": 4009,
-      "forks": 378,
-      "language": "TypeScript",
-      "topics": [
-        "agent-collaboration",
-        "agent-orchestration",
-        "agent-workspace",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-agents",
-        "ai-tools",
-        "ai-workspace"
-      ],
-      "category": "Agent",
-      "tags": [
-        "Agent",
-        "agent collaboration",
-        "agent orchestration",
-        "agent workspace"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/tutti-os/tutti",
-      "coverHeight": 260,
-      "coverColor": "#624237",
-      "score": 119.0,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
-      "aiSignals": [
-        "agent",
-        "agentic",
-        "ai",
-        "claude",
-        "codex",
-        "mcp",
-        "vibe"
-      ],
-      "sourceQuery": "vibe-coding-hot",
-      "searchMode": "stars",
-      "createdAt": "2026-06-12T12:29:05Z",
-      "pushedAt": "2026-11-24T09:44:00Z",
-      "likes": 0,
-      "rank": 47
-    },
-    {
       "id": "octane0411__open-vibe-island",
       "repo": "Octane0411/open-vibe-island",
       "name": "open-vibe-island",
@@ -2259,7 +2205,7 @@
       "createdAt": "2026-04-02T03:37:49Z",
       "pushedAt": "2026-11-19T09:44:05Z",
       "likes": 0,
-      "rank": 48
+      "rank": 47
     },
     {
       "id": "zhnt__loushang",
@@ -2309,7 +2255,7 @@
       "createdAt": "2026-05-29T17:25:11Z",
       "pushedAt": "2026-12-12T14:32:16Z",
       "likes": 0,
-      "rank": 49
+      "rank": 48
     },
     {
       "id": "agent-sh__agentsys",
@@ -2358,7 +2304,7 @@
       "createdAt": "2026-01-15T09:33:05Z",
       "pushedAt": "2026-10-18T21:32:38Z",
       "likes": 0,
-      "rank": 50
+      "rank": 49
     },
     {
       "id": "phuryn__pm-skills",
@@ -2398,51 +2344,7 @@
       "createdAt": "2026-03-01T23:33:44Z",
       "pushedAt": "2026-09-14T21:15:33Z",
       "likes": 0,
-      "rank": 51
-    },
-    {
-      "id": "miurla__morphic",
-      "repo": "miurla/morphic",
-      "name": "morphic",
-      "description": "An AI-powered search engine with a generative UI",
-      "url": "https://github.com/miurla/morphic",
-      "stars": 9430,
-      "forks": 2384,
-      "language": "TypeScript",
-      "topics": [
-        "generative-ai",
-        "generative-ui",
-        "nextjs",
-        "ollama",
-        "react",
-        "searxng",
-        "shadcn-ui",
-        "tailwindcss"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "generative ai",
-        "generative ui",
-        "nextjs"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/miurla/morphic",
-      "coverHeight": 268,
-      "coverColor": "#3f345f",
-      "score": 115.5,
-      "aiSignals": [
-        "ai",
-        "generative"
-      ],
-      "sourceQuery": "generative-ui-rising",
-      "createdAt": "2024-04-05T13:55:29Z",
-      "pushedAt": "2026-12-16T02:28:11Z",
-      "likes": 0,
-      "rank": 52,
-      "starsDelta": 1,
-      "starsPerDay": 1.1,
-      "trendLabel": "rising",
-      "searchMode": "updated"
+      "rank": 50
     },
     {
       "id": "guokaigdg__animal-island-ui",
@@ -2484,7 +2386,7 @@
       "createdAt": "2026-04-12T16:53:42Z",
       "pushedAt": "2026-12-13T03:28:17Z",
       "likes": 0,
-      "rank": 53
+      "rank": 51
     },
     {
       "id": "iblai__vibe",
@@ -2534,7 +2436,7 @@
       "createdAt": "2026-03-27T23:48:36Z",
       "pushedAt": "2026-11-12T17:46:55Z",
       "likes": 0,
-      "rank": 54
+      "rank": 52
     },
     {
       "id": "dyoshikawa__rulesync",
@@ -2578,7 +2480,7 @@
       "createdAt": "2025-06-18T13:27:05Z",
       "pushedAt": "2026-11-25T07:18:35Z",
       "likes": 0,
-      "rank": 55
+      "rank": 53
     },
     {
       "id": "pullboard-dev__pullboard",
@@ -2627,7 +2529,7 @@
       "createdAt": "2026-10-07T04:14:39Z",
       "pushedAt": "2026-10-27T14:51:18Z",
       "likes": 0,
-      "rank": 56
+      "rank": 54
     },
     {
       "id": "swanhubx__swanlab",
@@ -2671,7 +2573,7 @@
       "createdAt": "2023-11-24T08:54:45Z",
       "pushedAt": "2026-11-10T03:24:34Z",
       "likes": 0,
-      "rank": 57
+      "rank": 55
     },
     {
       "id": "wondelai__skills",
@@ -2717,7 +2619,7 @@
       "createdAt": "2026-01-29T13:54:15Z",
       "pushedAt": "2026-11-21T19:03:39Z",
       "likes": 0,
-      "rank": 58
+      "rank": 56
     },
     {
       "id": "dojocodinglabs__remotion-superpowers",
@@ -2767,7 +2669,7 @@
       "createdAt": "2026-02-09T03:23:03Z",
       "pushedAt": "2026-12-18T06:25:58Z",
       "likes": 0,
-      "rank": 59
+      "rank": 57
     },
     {
       "id": "kbwo__ccmanager",
@@ -2816,7 +2718,51 @@
       "createdAt": "2025-06-07T12:41:22Z",
       "pushedAt": "2026-10-18T08:01:17Z",
       "likes": 0,
-      "rank": 60
+      "rank": 58
+    },
+    {
+      "id": "miurla__morphic",
+      "repo": "miurla/morphic",
+      "name": "morphic",
+      "description": "An AI-powered search engine with a generative UI",
+      "url": "https://github.com/miurla/morphic",
+      "stars": 9430,
+      "forks": 2383,
+      "language": "TypeScript",
+      "topics": [
+        "generative-ai",
+        "generative-ui",
+        "nextjs",
+        "ollama",
+        "react",
+        "searxng",
+        "shadcn-ui",
+        "tailwindcss"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "generative ai",
+        "generative ui",
+        "nextjs"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/miurla/morphic",
+      "coverHeight": 268,
+      "coverColor": "#3f345f",
+      "score": 109.5,
+      "aiSignals": [
+        "ai",
+        "generative"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "createdAt": "2024-04-05T13:55:29Z",
+      "pushedAt": "2026-12-19T02:00:31Z",
+      "likes": 0,
+      "rank": 59,
+      "starsDelta": 0,
+      "starsPerDay": 0.0,
+      "trendLabel": "hot",
+      "searchMode": "updated"
     },
     {
       "id": "withkynam__vibecode-pro-max-kit",
@@ -2866,7 +2812,7 @@
       "createdAt": "2026-05-27T05:46:25Z",
       "pushedAt": "2026-06-21T08:31:44Z",
       "likes": 0,
-      "rank": 61
+      "rank": 60
     },
     {
       "id": "chaterm__chaterm",
@@ -2912,7 +2858,7 @@
       "createdAt": "2025-04-14T04:19:01Z",
       "pushedAt": "2026-12-16T02:05:50Z",
       "likes": 0,
-      "rank": 62
+      "rank": 61
     },
     {
       "id": "decolua__9remote",
@@ -2962,7 +2908,7 @@
       "createdAt": "2026-04-18T08:55:52Z",
       "pushedAt": "2026-09-20T10:38:44Z",
       "likes": 0,
-      "rank": 63
+      "rank": 62
     },
     {
       "id": "campfirein__byterover-cli",
@@ -3009,7 +2955,7 @@
       "createdAt": "2025-06-19T22:40:22Z",
       "pushedAt": "2026-06-25T17:00:57Z",
       "likes": 0,
-      "rank": 64
+      "rank": 63
     },
     {
       "id": "polterguy__magic",
@@ -3055,7 +3001,7 @@
       "createdAt": "2019-03-16T04:57:01Z",
       "pushedAt": "2026-12-06T10:29:05Z",
       "likes": 0,
-      "rank": 65
+      "rank": 64
     },
     {
       "id": "huangwb8__chineseresearchlatex",
@@ -3101,7 +3047,7 @@
       "createdAt": "2024-02-12T18:29:19Z",
       "pushedAt": "2026-11-01T05:22:31Z",
       "likes": 0,
-      "rank": 66
+      "rank": 65
     },
     {
       "id": "marvkr__better-design",
@@ -3146,7 +3092,7 @@
       "createdAt": "2026-05-05T20:01:56Z",
       "pushedAt": "2026-12-09T18:36:36Z",
       "likes": 0,
-      "rank": 67,
+      "rank": 66,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -3197,7 +3143,7 @@
       "createdAt": "2018-01-14T05:13:19Z",
       "pushedAt": "2026-12-05T10:43:33Z",
       "likes": 0,
-      "rank": 68
+      "rank": 67
     },
     {
       "id": "crommaai__crommacode",
@@ -3245,7 +3191,7 @@
       "createdAt": "2026-11-12T04:02:00Z",
       "pushedAt": "2026-11-12T04:02:15Z",
       "likes": 0,
-      "rank": 69
+      "rank": 68
     },
     {
       "id": "vibeeval__vibecosystem",
@@ -3294,7 +3240,7 @@
       "createdAt": "2026-03-14T11:57:55Z",
       "pushedAt": "2026-11-11T23:44:40Z",
       "likes": 0,
-      "rank": 70
+      "rank": 69
     },
     {
       "id": "bitjaru__styleseed",
@@ -3341,7 +3287,7 @@
       "createdAt": "2026-04-07T02:32:20Z",
       "pushedAt": "2026-11-05T06:41:03Z",
       "likes": 0,
-      "rank": 71
+      "rank": 70
     },
     {
       "id": "agnosticui__agnosticui",
@@ -3383,11 +3329,55 @@
       "createdAt": "2020-09-07T21:03:08Z",
       "pushedAt": "2026-11-30T18:33:28Z",
       "likes": 0,
-      "rank": 72,
+      "rank": 71,
       "starsDelta": 1,
       "starsPerDay": 0.6,
       "trendLabel": "rising",
       "searchMode": "updated"
+    },
+    {
+      "id": "sagarmainkar__hermes-genui",
+      "repo": "sagarmainkar/hermes-genui",
+      "name": "hermes-genui",
+      "description": "Generative UI for Hermes Agent: charts, tables, plans, calculators and explainers drawn right in Hermes Desktop chat replies",
+      "url": "https://github.com/sagarmainkar/hermes-genui",
+      "stars": 213,
+      "forks": 17,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "data-visualization",
+        "generative-ui",
+        "hermes-agent",
+        "hermes-plugin",
+        "llm"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "ai agents",
+        "data visualization",
+        "generative ui"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/sagarmainkar/hermes-genui",
+      "coverHeight": 197,
+      "coverColor": "#345449",
+      "score": 103.0,
+      "starsDelta": 3,
+      "starsPerDay": 3.9,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "generative",
+        "llm"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-11-03T11:24:44Z",
+      "pushedAt": "2026-12-18T02:16:20Z",
+      "likes": 0,
+      "rank": 72
     },
     {
       "id": "tninja__ai-code-interface.el",
@@ -4342,7 +4332,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/comarkdown/comark",
       "coverHeight": 205,
       "coverColor": "#3f345f",
-      "score": 96.9,
+      "score": 96.8,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -5068,6 +5058,48 @@
       "rank": 109
     },
     {
+      "id": "moi-computer__moi",
+      "repo": "moi-computer/moi",
+      "name": "moi",
+      "description": "💾 Moi: agent-agnostic generative UI workspace. Give your agent a skill and let it build software around itself.",
+      "url": "https://github.com/moi-computer/moi",
+      "stars": 230,
+      "forks": 19,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "claude-code",
+        "claude-skills",
+        "generative-ui",
+        "openclaw"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "agents",
+        "claude code",
+        "claude skills"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/moi-computer/moi",
+      "coverHeight": 170,
+      "coverColor": "#345449",
+      "score": 93.1,
+      "starsDelta": 1,
+      "starsPerDay": 1.3,
+      "trendLabel": "rising",
+      "aiSignals": [
+        "agent",
+        "claude",
+        "generative"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-03-07T12:09:57Z",
+      "pushedAt": "2026-12-15T11:06:18Z",
+      "likes": 0,
+      "rank": 110
+    },
+    {
       "id": "roedyrustam__vibes-plug",
       "repo": "roedyrustam/vibes-plug",
       "name": "vibes-plug",
@@ -5114,7 +5146,7 @@
       "createdAt": "2026-05-21T21:03:29Z",
       "pushedAt": "2026-09-30T19:35:36Z",
       "likes": 0,
-      "rank": 110
+      "rank": 111
     },
     {
       "id": "mobilereality__mdma",
@@ -5162,7 +5194,7 @@
       "createdAt": "2026-03-04T15:18:17Z",
       "pushedAt": "2026-11-25T12:57:18Z",
       "likes": 0,
-      "rank": 111
+      "rank": 112
     },
     {
       "id": "alphamao1__alphamao_skills",
@@ -5209,7 +5241,7 @@
       "createdAt": "2026-01-23T07:09:45Z",
       "pushedAt": "2026-12-11T05:51:32Z",
       "likes": 0,
-      "rank": 112
+      "rank": 113
     },
     {
       "id": "thibautrey__multivibe",
@@ -5258,7 +5290,7 @@
       "createdAt": "2026-02-27T08:56:16Z",
       "pushedAt": "2026-12-04T08:42:09Z",
       "likes": 0,
-      "rank": 113
+      "rank": 114
     },
     {
       "id": "digipulse-engineering__gaai-framework",
@@ -5305,50 +5337,6 @@
       "searchMode": "updated",
       "createdAt": "2026-02-07T16:24:30Z",
       "pushedAt": "2026-10-28T19:02:27Z",
-      "likes": 0,
-      "rank": 114
-    },
-    {
-      "id": "sagarmainkar__hermes-genui",
-      "repo": "sagarmainkar/hermes-genui",
-      "name": "hermes-genui",
-      "description": "Generative UI for Hermes Agent: charts, tables, plans, calculators and explainers drawn right in Hermes Desktop chat replies",
-      "url": "https://github.com/sagarmainkar/hermes-genui",
-      "stars": 210,
-      "forks": 17,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "data-visualization",
-        "generative-ui",
-        "hermes-agent",
-        "hermes-plugin",
-        "llm"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "ai agents",
-        "data visualization",
-        "generative ui"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/sagarmainkar/hermes-genui",
-      "coverHeight": 197,
-      "coverColor": "#345449",
-      "score": 89.8,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
-      "aiSignals": [
-        "agent",
-        "ai",
-        "generative",
-        "llm"
-      ],
-      "sourceQuery": "generative-ui-rising",
-      "searchMode": "updated",
-      "createdAt": "2026-11-03T11:24:44Z",
-      "pushedAt": "2026-12-18T02:16:20Z",
       "likes": 0,
       "rank": 115
     },
@@ -5564,7 +5552,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/receptron/MulmoChat",
       "coverHeight": 186,
       "coverColor": "#214b4c",
-      "score": 88.7,
+      "score": 88.6,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -5576,7 +5564,7 @@
       "sourceQuery": "generative-ui-rising",
       "searchMode": "updated",
       "createdAt": "2025-09-13T21:25:04Z",
-      "pushedAt": "2026-12-18T13:11:49Z",
+      "pushedAt": "2026-12-18T19:29:11Z",
       "likes": 0,
       "rank": 120
     },
@@ -5898,48 +5886,6 @@
       "rank": 127
     },
     {
-      "id": "moi-computer__moi",
-      "repo": "moi-computer/moi",
-      "name": "moi",
-      "description": "💾 Moi: agent-agnostic generative UI workspace. Give your agent a skill and let it build software around itself.",
-      "url": "https://github.com/moi-computer/moi",
-      "stars": 229,
-      "forks": 19,
-      "language": "TypeScript",
-      "topics": [
-        "agents",
-        "claude-code",
-        "claude-skills",
-        "generative-ui",
-        "openclaw"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "agents",
-        "claude code",
-        "claude skills"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/moi-computer/moi",
-      "coverHeight": 170,
-      "coverColor": "#345449",
-      "score": 86.3,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
-      "aiSignals": [
-        "agent",
-        "claude",
-        "generative"
-      ],
-      "sourceQuery": "generative-ui-rising",
-      "searchMode": "updated",
-      "createdAt": "2026-03-07T12:09:57Z",
-      "pushedAt": "2026-12-15T11:06:18Z",
-      "likes": 0,
-      "rank": 128
-    },
-    {
       "id": "edison7009__coffee-cli",
       "repo": "edison7009/Coffee-CLI",
       "name": "Coffee-CLI",
@@ -5978,7 +5924,7 @@
       "createdAt": "2026-04-08T14:52:49Z",
       "pushedAt": "2026-11-16T06:04:01Z",
       "likes": 0,
-      "rank": 129
+      "rank": 128
     },
     {
       "id": "miskibin__synkopa",
@@ -6022,7 +5968,7 @@
       "createdAt": "2026-08-19T07:17:19Z",
       "pushedAt": "2026-12-07T12:54:04Z",
       "likes": 0,
-      "rank": 130
+      "rank": 129
     },
     {
       "id": "neuraliying__awesome-agent-harnesses",
@@ -6070,7 +6016,7 @@
       "createdAt": "2026-07-02T17:04:38Z",
       "pushedAt": "2026-11-22T18:11:16Z",
       "likes": 0,
-      "rank": 131
+      "rank": 130
     },
     {
       "id": "rizukirr__no-vibe",
@@ -6118,7 +6064,7 @@
       "createdAt": "2026-04-09T16:08:42Z",
       "pushedAt": "2026-10-29T17:50:35Z",
       "likes": 0,
-      "rank": 132
+      "rank": 131
     },
     {
       "id": "pengyue-polaron__deepseek-harness-genui",
@@ -6163,7 +6109,7 @@
       "createdAt": "2026-08-14T20:28:02Z",
       "pushedAt": "2026-12-06T04:04:57Z",
       "likes": 0,
-      "rank": 133
+      "rank": 132
     },
     {
       "id": "baidu__cosui",
@@ -6209,7 +6155,7 @@
       "createdAt": "2025-12-16T02:47:22Z",
       "pushedAt": "2026-12-07T14:04:20Z",
       "likes": 0,
-      "rank": 134
+      "rank": 133
     },
     {
       "id": "molefrog__moi",
@@ -6247,7 +6193,7 @@
       "createdAt": "2026-03-07T12:09:57Z",
       "pushedAt": "2026-11-08T10:13:22Z",
       "likes": 0,
-      "rank": 135,
+      "rank": 134,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -6283,6 +6229,51 @@
       "searchMode": "updated",
       "createdAt": "2026-02-27T11:26:28Z",
       "pushedAt": "2026-10-26T04:07:46Z",
+      "likes": 0,
+      "rank": 135
+    },
+    {
+      "id": "sujalxplores__v0.diy",
+      "repo": "SujalXplores/v0.diy",
+      "name": "v0.diy",
+      "description": "An open-source alternative of v0.app with AI-powered React component generation",
+      "url": "https://github.com/SujalXplores/v0.diy",
+      "stars": 172,
+      "forks": 82,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "code-generation",
+        "generative-ui",
+        "llm",
+        "nextjs",
+        "postgres",
+        "prisma",
+        "react"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "AI",
+        "code generation",
+        "generative ui"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/SujalXplores/v0.diy",
+      "coverHeight": 242,
+      "coverColor": "#624237",
+      "score": 84.3,
+      "starsDelta": 0,
+      "starsPerDay": 0.0,
+      "trendLabel": "hot",
+      "aiSignals": [
+        "ai",
+        "generative",
+        "llm"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2024-12-14T06:50:44Z",
+      "pushedAt": "2026-12-19T05:10:18Z",
       "likes": 0,
       "rank": 136
     },
@@ -6333,51 +6324,6 @@
       "rank": 137
     },
     {
-      "id": "sujalxplores__v0.diy",
-      "repo": "SujalXplores/v0.diy",
-      "name": "v0.diy",
-      "description": "An open-source alternative of v0.app with AI-powered React component generation",
-      "url": "https://github.com/SujalXplores/v0.diy",
-      "stars": 172,
-      "forks": 82,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "code-generation",
-        "generative-ui",
-        "llm",
-        "nextjs",
-        "postgres",
-        "prisma",
-        "react"
-      ],
-      "category": "UI / Design",
-      "tags": [
-        "UI / Design",
-        "AI",
-        "code generation",
-        "generative ui"
-      ],
-      "thumbnail": "https://opengraph.githubassets.com/1/SujalXplores/v0.diy",
-      "coverHeight": 242,
-      "coverColor": "#624237",
-      "score": 84.2,
-      "starsDelta": 0,
-      "starsPerDay": 0.0,
-      "trendLabel": "hot",
-      "aiSignals": [
-        "ai",
-        "generative",
-        "llm"
-      ],
-      "sourceQuery": "generative-ui-rising",
-      "searchMode": "updated",
-      "createdAt": "2024-12-14T06:50:44Z",
-      "pushedAt": "2026-12-17T06:11:45Z",
-      "likes": 0,
-      "rank": 138
-    },
-    {
       "id": "ccharlie-xiu__wuch-ai",
       "repo": "CCharlie-xiu/wuch-ai",
       "name": "wuch-ai",
@@ -6421,7 +6367,7 @@
       "createdAt": "2026-10-20T08:50:56Z",
       "pushedAt": "2026-12-01T01:42:11Z",
       "likes": 0,
-      "rank": 139
+      "rank": 138
     },
     {
       "id": "ggui-ai__ggui",
@@ -6452,7 +6398,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/ggui-ai/ggui",
       "coverHeight": 234,
       "coverColor": "#244867",
-      "score": 83.3,
+      "score": 83.2,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -6469,7 +6415,7 @@
       "createdAt": "2026-03-23T13:35:41Z",
       "pushedAt": "2026-12-12T04:29:13Z",
       "likes": 0,
-      "rank": 140
+      "rank": 139
     },
     {
       "id": "legioncodeinc__vibe-coding-tools",
@@ -6516,7 +6462,7 @@
       "createdAt": "2026-05-23T13:05:29Z",
       "pushedAt": "2026-09-23T04:18:37Z",
       "likes": 0,
-      "rank": 141
+      "rank": 140
     },
     {
       "id": "oisee__vibing-steampunk",
@@ -6556,7 +6502,7 @@
       "createdAt": "2025-12-01T18:40:26Z",
       "pushedAt": "2026-10-02T17:20:34Z",
       "likes": 0,
-      "rank": 142
+      "rank": 141
     },
     {
       "id": "othmanadi__openui-forge",
@@ -6604,7 +6550,7 @@
       "createdAt": "2026-03-22T14:50:50Z",
       "pushedAt": "2026-12-10T18:37:44Z",
       "likes": 0,
-      "rank": 143
+      "rank": 142
     },
     {
       "id": "jiaxuan-tao__vibe-coding-lab",
@@ -6651,7 +6597,7 @@
       "createdAt": "2026-07-05T18:00:18Z",
       "pushedAt": "2026-10-28T19:43:11Z",
       "likes": 0,
-      "rank": 144
+      "rank": 143
     },
     {
       "id": "ghostapp-ai__ghost",
@@ -6682,7 +6628,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/ghostapp-ai/ghost",
       "coverHeight": 210,
       "coverColor": "#244867",
-      "score": 81.8,
+      "score": 81.7,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -6697,7 +6643,7 @@
       "createdAt": "2026-02-20T14:18:33Z",
       "pushedAt": "2026-12-17T06:41:16Z",
       "likes": 0,
-      "rank": 145
+      "rank": 144
     },
     {
       "id": "mostra-dev__mostra",
@@ -6745,7 +6691,7 @@
       "createdAt": "2026-10-10T15:21:16Z",
       "pushedAt": "2026-12-14T12:29:22Z",
       "likes": 0,
-      "rank": 146
+      "rank": 145
     },
     {
       "id": "agents-ui__agents-kit",
@@ -6790,7 +6736,7 @@
       "createdAt": "2025-07-07T18:01:33Z",
       "pushedAt": "2026-09-14T15:27:45Z",
       "likes": 0,
-      "rank": 147
+      "rank": 146
     },
     {
       "id": "haabe__mycelium",
@@ -6838,7 +6784,7 @@
       "createdAt": "2026-04-07T10:48:02Z",
       "pushedAt": "2026-12-16T23:16:19Z",
       "likes": 0,
-      "rank": 148
+      "rank": 147
     },
     {
       "id": "algoprog__hydor",
@@ -6847,7 +6793,7 @@
       "description": "One workspace for you and all your AI agents with unified memory",
       "url": "https://github.com/algoprog/hydor",
       "stars": 18,
-      "forks": 2,
+      "forks": 3,
       "language": "TypeScript",
       "topics": [
         "agent-client-protocol",
@@ -6869,7 +6815,7 @@
       "thumbnail": "https://opengraph.githubassets.com/1/algoprog/hydor",
       "coverHeight": 253,
       "coverColor": "#3f345f",
-      "score": 80.9,
+      "score": 81.0,
       "starsDelta": 0,
       "starsPerDay": 0.0,
       "trendLabel": "hot",
@@ -6885,9 +6831,9 @@
       "sourceQuery": "generative-ui-rising",
       "searchMode": "updated",
       "createdAt": "2026-10-30T21:55:09Z",
-      "pushedAt": "2026-12-17T20:33:09Z",
+      "pushedAt": "2026-12-19T07:51:35Z",
       "likes": 0,
-      "rank": 149
+      "rank": 148
     },
     {
       "id": "sandeshnaroju__ai-skill-engine",
@@ -6935,7 +6881,7 @@
       "createdAt": "2026-08-02T13:25:56Z",
       "pushedAt": "2026-11-17T13:59:01Z",
       "likes": 0,
-      "rank": 150
+      "rank": 149
     },
     {
       "id": "agihunt__blurt",
@@ -6983,7 +6929,7 @@
       "createdAt": "2026-09-25T09:59:27Z",
       "pushedAt": "2026-10-10T09:30:31Z",
       "likes": 0,
-      "rank": 151
+      "rank": 150
     },
     {
       "id": "hooosberg__tedcub",
@@ -7031,7 +6977,7 @@
       "createdAt": "2026-12-09T18:21:52Z",
       "pushedAt": "2026-12-18T17:24:42Z",
       "likes": 0,
-      "rank": 152
+      "rank": 151
     },
     {
       "id": "copilotkit__generative-ui",
@@ -7070,7 +7016,7 @@
       "createdAt": "2026-01-08T14:15:31Z",
       "pushedAt": "2026-03-20T19:55:36Z",
       "likes": 0,
-      "rank": 153
+      "rank": 152
     },
     {
       "id": "007m7__sego-agent",
@@ -7118,7 +7064,7 @@
       "createdAt": "2026-05-20T08:08:10Z",
       "pushedAt": "2026-09-18T16:03:00Z",
       "likes": 0,
-      "rank": 154
+      "rank": 153
     },
     {
       "id": "mirafold__mirafold",
@@ -7166,6 +7112,52 @@
       "searchMode": "updated",
       "createdAt": "2026-07-04T05:53:21Z",
       "pushedAt": "2026-10-03T17:07:43Z",
+      "likes": 0,
+      "rank": 154
+    },
+    {
+      "id": "natuworkguy__flash",
+      "repo": "Natuworkguy/Flash",
+      "name": "Flash",
+      "description": "A local-first autonomous agent harness with a web UI, live charts and buttons in its answers, sparks that keep working while you sleep, voice, and a real browser.",
+      "url": "https://github.com/Natuworkguy/Flash",
+      "stars": 23,
+      "forks": 1,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agent-shell",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-coding",
+        "ai-coding-assistant",
+        "ai-shell"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "agent harness",
+        "agent shell",
+        "AI"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/Natuworkguy/Flash",
+      "coverHeight": 238,
+      "coverColor": "#5b3d5c",
+      "score": 78.8,
+      "starsDelta": 0,
+      "starsPerDay": 0.0,
+      "trendLabel": "hot",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "generative",
+        "llm"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-05-03T23:54:49Z",
+      "pushedAt": "2026-12-19T08:33:25Z",
       "likes": 0,
       "rank": 155
     },
@@ -7263,6 +7255,105 @@
       "rank": 157
     },
     {
+      "id": "awaku7__agentcli",
+      "repo": "awaku7/agentcli",
+      "name": "agentcli",
+      "description": "LLM agent running on your local PC, Compatible with various LLM models. Can do anything.",
+      "url": "https://github.com/awaku7/agentcli",
+      "stars": 12,
+      "forks": 2,
+      "language": "Python",
+      "topics": [
+        "a2a",
+        "a2a-client",
+        "a2a-server",
+        "agent",
+        "agentic-ai",
+        "azure",
+        "bedrock",
+        "chatcompletion-api"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "a2a",
+        "a2a client",
+        "a2a server"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/awaku7/agentcli",
+      "coverHeight": 268,
+      "coverColor": "#3f345f",
+      "score": 78.0,
+      "starsDelta": 0,
+      "starsPerDay": 0.0,
+      "trendLabel": "hot",
+      "aiSignals": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "gemini",
+        "generative",
+        "llm",
+        "mcp"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-02-11T04:21:24Z",
+      "pushedAt": "2026-12-19T11:19:46Z",
+      "likes": 0,
+      "rank": 158
+    },
+    {
+      "id": "aaen-studios__loom",
+      "repo": "aaen-studios/loom",
+      "name": "loom",
+      "description": "A self-hosted app for chatting with your own AI agents from your computer and phone. Agents run on Claude Code, Codex and others over ACP. Calx server, native desktop and iPhone apps.",
+      "url": "https://github.com/aaen-studios/loom",
+      "stars": 11,
+      "forks": 3,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agents",
+        "ai-assistant",
+        "calx",
+        "chat",
+        "claude-code",
+        "codex"
+      ],
+      "category": "UI / Design",
+      "tags": [
+        "UI / Design",
+        "acp",
+        "agent client protocol",
+        "ai agents"
+      ],
+      "thumbnail": "https://opengraph.githubassets.com/1/aaen-studios/loom",
+      "coverHeight": 210,
+      "coverColor": "#244867",
+      "score": 77.1,
+      "starsDelta": 0,
+      "starsPerDay": 0.0,
+      "trendLabel": "hot",
+      "aiSignals": [
+        "agent",
+        "ai",
+        "claude",
+        "codex",
+        "generative",
+        "llm",
+        "mcp"
+      ],
+      "sourceQuery": "generative-ui-rising",
+      "searchMode": "updated",
+      "createdAt": "2026-09-15T15:50:54Z",
+      "pushedAt": "2026-12-15T02:07:48Z",
+      "likes": 0,
+      "rank": 159
+    },
+    {
       "id": "copilotkit__generative-ui-playground",
       "repo": "CopilotKit/generative-ui-playground",
       "name": "generative-ui-playground",
@@ -7305,7 +7396,7 @@
       "createdAt": "2026-01-21T13:35:24Z",
       "pushedAt": "2026-10-06T20:57:57Z",
       "likes": 0,
-      "rank": 158
+      "rank": 160
     },
     {
       "id": "donivatamazondotcom__obsidian-agent-console",
@@ -7352,7 +7443,7 @@
       "createdAt": "2026-04-30T17:26:10Z",
       "pushedAt": "2026-12-17T19:03:33Z",
       "likes": 0,
-      "rank": 159
+      "rank": 161
     },
     {
       "id": "chat2anyllm__awesome-claude-plugins",
@@ -7394,7 +7485,7 @@
       "createdAt": "2025-12-23T00:47:15Z",
       "pushedAt": "2026-10-22T04:10:38Z",
       "likes": 0,
-      "rank": 160
+      "rank": 162
     }
   ]
 }

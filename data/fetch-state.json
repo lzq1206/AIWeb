@@ -1,8 +1,88 @@
 {
-  "nextSearch": 4,
-  "runs": 307,
-  "lastRun": "2026-12-19T05:10:10.404412Z",
+  "nextSearch": 0,
+  "runs": 308,
+  "lastRun": "2026-12-19T12:04:30.310300Z",
   "starHistory": {
+    "nocobase/nocobase": {
+      "stars": 25311,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "copilotkit/openbot": {
+      "stars": 16417,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "miurla/morphic": {
+      "stars": 9430,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "shadcn-ui/ui": {
+      "stars": 131010,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "comarkdown/comark": {
+      "stars": 1123,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "builderio/agent-native": {
+      "stars": 7886,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "a2ui-project/a2ui": {
+      "stars": 19922,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "sagarmainkar/hermes-genui": {
+      "stars": 213,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "moi-computer/moi": {
+      "stars": 230,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "mustbesimo/web-design-studio": {
+      "stars": 65,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "sujalxplores/v0.diy": {
+      "stars": 172,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "ggui-ai/ggui": {
+      "stars": 44,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "mostra-dev/mostra": {
+      "stars": 26,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "algoprog/hydor": {
+      "stars": 18,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "receptron/mulmochat": {
+      "stars": 181,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "ghostapp-ai/ghost": {
+      "stars": 58,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "sickn33/agentic-awesome-skills": {
+      "stars": 51809,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "natuworkguy/flash": {
+      "stars": 23,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "awaku7/agentcli": {
+      "stars": 12,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
+    "aaen-studios/loom": {
+      "stars": 11,
+      "observedAt": "2026-12-19T12:04:27.247195Z"
+    },
     "jetbrains/thinkrail": {
       "stars": 8624,
       "observedAt": "2026-12-19T05:10:07.105651Z"
@@ -13,10 +93,6 @@
     },
     "foryourhealth111-pixel/vibe-skills": {
       "stars": 3883,
-      "observedAt": "2026-12-19T05:10:07.105651Z"
-    },
-    "nocobase/nocobase": {
-      "stars": 25309,
       "observedAt": "2026-12-19T05:10:07.105651Z"
     },
     "upstash/context7": {
@@ -151,76 +227,12 @@
       "stars": 364,
       "observedAt": "2026-12-18T21:58:08.014357Z"
     },
-    "copilotkit/openbot": {
-      "stars": 16292,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "miurla/morphic": {
-      "stars": 9430,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "shadcn-ui/ui": {
-      "stars": 130963,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "comarkdown/comark": {
-      "stars": 1123,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "builderio/agent-native": {
-      "stars": 7885,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "a2ui-project/a2ui": {
-      "stars": 19900,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "sagarmainkar/hermes-genui": {
-      "stars": 210,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "moi-computer/moi": {
-      "stars": 229,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "mustbesimo/web-design-studio": {
-      "stars": 65,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "sujalxplores/v0.diy": {
-      "stars": 172,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "ggui-ai/ggui": {
-      "stars": 44,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "mostra-dev/mostra": {
-      "stars": 26,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "algoprog/hydor": {
-      "stars": 18,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
     "marcusquinn/aidevops": {
       "stars": 488,
       "observedAt": "2026-12-18T17:42:39.271352Z"
     },
-    "receptron/mulmochat": {
-      "stars": 181,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "ghostapp-ai/ghost": {
-      "stars": 58,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
     "heyvhuang/copybook-skills": {
       "stars": 159,
-      "observedAt": "2026-12-18T17:42:39.271352Z"
-    },
-    "sickn33/agentic-awesome-skills": {
-      "stars": 51727,
       "observedAt": "2026-12-18T17:42:39.271352Z"
     },
     "swingerman/engineer": {
@@ -235,16 +247,8 @@
       "stars": 868,
       "observedAt": "2026-12-18T09:34:08.795143Z"
     },
-    "natuworkguy/flash": {
-      "stars": 23,
-      "observedAt": "2026-12-17T19:44:30.434214Z"
-    },
     "open-kitty/spec-kitty": {
       "stars": 1787,
-      "observedAt": "2026-12-17T19:44:30.434214Z"
-    },
-    "awaku7/agentcli": {
-      "stars": 12,
       "observedAt": "2026-12-17T19:44:30.434214Z"
     },
     "donivatamazondotcom/obsidian-agent-console": {
